@@ -1,0 +1,400 @@
+12-12 02:08:03.572  1047  1047 W Telephony: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: code: 1
+12-12 02:08:03.572  1047  1047 W Telephony: registerImsRegistrationCallback: registration failed, no ImsService available. Exception: code: 1
+12-12 02:08:03.576  1719  1779 I A       : Using proto config with mendel
+12-12 02:08:03.576  1719  1779 I A       : Proto config empty. Exit merge.
+12-12 02:08:03.580  1719  2457 I A       : Using proto config with mendel
+12-12 02:08:03.580  1719  2457 I A       : Proto config empty. Exit merge.
+12-12 02:08:03.580  1719  2457 I A       : Using proto config with mendel
+12-12 02:08:03.580  1719  2457 I A       : Proto config empty. Exit merge.
+12-12 02:08:03.581  1719  2457 I MicroDataManager: Location for model with model type: 1 and locale: en-US, is : en-US/hotword.data
+12-12 02:08:03.581  1719  2457 I A       : Using proto config with mendel
+12-12 02:08:03.581  1719  2457 I A       : Proto config empty. Exit merge.
+12-12 02:08:03.581  1719  2457 I MicroDataManager: Location for model with model type: 1 and locale: en-US, is : en-US/hotword.data
+12-12 02:08:03.584  1719  2769 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.google.android.googlequicksearchbox/app_webview/variations_seed_new"
+12-12 02:08:03.584  1719  2769 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.google.android.googlequicksearchbox/app_webview/variations_seed"
+12-12 02:08:03.587   519   758 I WifiClientModeImpl[23821:wlan0]: Update current security type to 0
+12-12 02:08:03.587   519  2174 W JobScheduler: Job didn't exist in JobStore: ed499bb #u0a132/-163 com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService
+12-12 02:08:03.590  2594  2594 I Analytics: Running on TYPE_PHONE
+12-12 02:08:03.591  1719  2164 I SodaSilentEnrollment: Executing HotwordSilentEnrollment, updateOnly: true
+12-12 02:08:03.599  1047  1047 D MultiSimSettingController: onCarrierConfigChanged phoneId 0 subId 1
+12-12 02:08:03.599  1047  1047 D MultiSimSettingController: isReadyToReevaluate: subInfoInitialized=true, carrierConfigsLoaded=true
+12-12 02:08:03.617   834   901 D EGL_emulation: app_time_stats: avg=489.71ms min=34.53ms max=2120.26ms count=6
+12-12 02:08:03.617  1047  1047 D MultiSimSettingController: updateDefaults
+--
+12-12 02:08:03.715  2517  2766 W WPCategoryProvider: android.content.pm.PackageManager$NameNotFoundException: com.google.pixel.livewallpaper
+12-12 02:08:03.715  2517  2766 W WPCategoryProvider: 	at android.app.ApplicationPackageManager.getApplicationInfoAsUser(ApplicationPackageManager.java:507)
+12-12 02:08:03.715  2517  2766 W WPCategoryProvider: 	at android.app.ApplicationPackageManager.getApplicationInfo(ApplicationPackageManager.java:490)
+12-12 02:08:03.715  2517  2766 W WPCategoryProvider: 	at android.app.ApplicationPackageManager.getApplicationInfo(ApplicationPackageManager.java:484)
+12-12 02:08:03.715  2517  2766 W WPCategoryProvider: 	at com.google.android.apps.wallpaper.module.WallpaperCategoryProvider$GoogleFetchCategoriesTask.doInBackground(WallpaperCategoryProvider.java:13)
+12-12 02:08:03.715  2517  2766 W WPCategoryProvider: 	at com.google.android.apps.wallpaper.module.WallpaperCategoryProvider$GoogleFetchCategoriesTask.doInBackground(WallpaperCategoryProvider.java:1)
+12-12 02:08:03.715  2517  2766 W WPCategoryProvider: 	at android.os.AsyncTask$3.call(AsyncTask.java:394)
+12-12 02:08:03.715  2517  2766 W WPCategoryProvider: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-12 02:08:03.715  2517  2766 W WPCategoryProvider: 	at android.os.AsyncTask$SerialExecutor$1.run(AsyncTask.java:305)
+12-12 02:08:03.715  2517  2766 W WPCategoryProvider: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 02:08:03.715  2517  2766 W WPCategoryProvider: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 02:08:03.715  2517  2766 W WPCategoryProvider: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 02:08:03.717   519  1908 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-12 02:08:03.717   519  1908 D PackageManager: Clear ephemeral installer activity
+12-12 02:08:03.722   519   758 I WifiClientModeImpl[23821:wlan0]: Update current security type to 0 from network connection event.
+12-12 02:08:03.724   519  2174 W JobScheduler: Job didn't exist in JobStore: 199f64a #u0a132/-167 com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService
+12-12 02:08:03.725   519  1393 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-12 02:08:03.725   519  1393 D PackageManager: Clear ephemeral installer activity
+12-12 02:08:03.733  1450  2612 W ProviderHelper: Unknown dynamite feature providerinstaller.dynamite
+12-12 02:08:03.733  1450  2612 I DynamiteModule: Considering local module com.google.android.gms.providerinstaller.dynamite:1 and remote module com.google.android.gms.providerinstaller.dynamite:0
+12-12 02:08:03.733  1450  2612 I DynamiteModule: Selected local version of com.google.android.gms.providerinstaller.dynamite
+--
+12-12 02:08:03.773  1091  2361 E OneSearchSuggestProvider: io.grpc.StatusRuntimeException: UNKNOWN
+12-12 02:08:03.773  1091  2361 E OneSearchSuggestProvider: 	at S2.d.a(Unknown Source:68)
+12-12 02:08:03.773  1091  2361 E OneSearchSuggestProvider: 	at io.grpc.internal.p.b(Unknown Source:32)
+12-12 02:08:03.773  1091  2361 E OneSearchSuggestProvider: 	at io.grpc.internal.p.a(Unknown Source:14)
+12-12 02:08:03.773  1091  2361 E OneSearchSuggestProvider: 	at io.grpc.internal.C.run(Unknown Source:6)
+12-12 02:08:03.773  1091  2361 E OneSearchSuggestProvider: 	at io.grpc.internal.y2.run(Unknown Source:18)
+12-12 02:08:03.773  1091  2361 E OneSearchSuggestProvider: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 02:08:03.773  1091  2361 E OneSearchSuggestProvider: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 02:08:03.773  1091  2361 E OneSearchSuggestProvider: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 02:08:03.774  1719  2352 I A       : Proto config empty. Exit merge.
+12-12 02:08:03.774  1719  2352 I A       : Using proto config with mendel
+12-12 02:08:03.774  1719  2352 I A       : Proto config empty. Exit merge.
+12-12 02:08:03.774  1719  2352 I MicroDataManager: Location for model with model type: 1 and locale: en-US, is : en-US/hotword.data
+12-12 02:08:03.774  1719  2352 I A       : Using proto config with mendel
+12-12 02:08:03.774  1719  2352 I A       : Proto config empty. Exit merge.
+12-12 02:08:03.774  1091  1091 D SearchTargetUtil:  query= size=0
+12-12 02:08:03.775  1719  2352 I MicroDataManager: Location for model with model type: 1 and locale: en-US, is : en-US/hotword.data
+12-12 02:08:03.775  1719  2352 I MicroDataManager: Already initialized, obtaining the hotword data immediately.
+12-12 02:08:03.775  1719  2352 I MicroDataManager: Returning previous model again for:
+12-12 02:08:03.775  1719  2352 I MicroDataManager:  LOC: en-US/hotword.data SR: 16000 CC: 1
+12-12 02:08:03.775   834   900 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+--
+12-12 02:08:03.880   519   758 E WifiStaIfaceAidlImpl: installApfPacketFilter failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-12 02:08:03.888   338   338 D Zygote  : Forked child process 2785
+12-12 02:08:03.889  2594  2594 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 10147; state: ENABLED
+12-12 02:08:03.890  1719  2203 I cr_CronetLibraryLoader: Cronet version: 102.0.4973.2, arch: x86_64
+12-12 02:08:03.891  1716  2794 W ContextImpl: Failed to ensure /data/user/0/com.google.android.gms/shared_prefs: mkdir failed: EACCES (Permission denied)
+12-12 02:08:03.894  1716  2339 W ziparchive: Unable to open '/data/user/0/com.google.android.apps.youtube.music/cache/1675452915457.dm': No such file or directory
+12-12 02:08:03.895   519   548 W ActivityManager: Slow operation: 194ms so far, now at startProcess: returned from zygote!
+12-12 02:08:03.896  2594  2594 I SnapshotHandler: Unable to retrieve flag snapshot for com.google.android.tts#com.google.android.tts, using defaults.
+12-12 02:08:03.910   519   548 W ActivityManager: Slow operation: 210ms so far, now at startProcess: done updating battery stats
+12-12 02:08:03.910   519   548 W ActivityManager: Slow operation: 210ms so far, now at startProcess: building log message
+12-12 02:08:03.910   519   548 I ActivityManager: Start proc 2785:com.google.android.webview:webview_service/u0a133 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-12 02:08:03.910   519   548 W ActivityManager: Slow operation: 210ms so far, now at startProcess: starting to update pids map
+12-12 02:08:03.913   519   548 W ActivityManager: Slow operation: 213ms so far, now at startProcess: done updating pids map
+12-12 02:08:03.914   337   374 I netd    : setProcSysNet(6, 1, wlan0, accept_ra, 2) <0.11ms>
+12-12 02:08:03.914   337   374 I netd    : interfaceSetIPv6PrivacyExtensions(wlan0, true) <0.02ms>
+12-12 02:08:03.915   519  1902 D ConnectivityService: requestNetwork for uid/pid:10156/1716 activeRequest: null callbackRequest: 71 [NetworkRequest [ REQUEST id=72, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10156 RequestorUid: 10156 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-12 02:08:03.917   519  2174 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10147. pid: 2594
+12-12 02:08:03.917   337   374 I netd    : setIPv6AddrGenMode(wlan0, 2) <2.67ms>
+12-12 02:08:03.918   337   374 I netd    : interfaceSetEnableIPv6(wlan0, true) <0.08ms>
+12-12 02:08:03.920  1716  2264 I FA      : App measurement disabled via the manifest
+12-12 02:08:03.921  2594  2594 I GoogleTtsServicePeer: Creating Google TTS service, version googletts.google-speech-apk_20230123.02_p3.506463867
+--
+12-12 02:08:03.925   519   758 E WifiStaIfaceAidlImpl: installApfPacketFilter failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-12 02:08:03.925   337   374 I netd    : interfaceGetCfg(wlan0) -> {InterfaceConfigurationParcel{ifName: wlan0, hwAddr: 02:15:b2:00:00:00, ipv4Addr: 0.0.0.0, prefixLength: 0, flags: [up, broadcast, running, multicast]}} <0.05ms>
+12-12 02:08:03.926   519   758 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=72, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10156 RequestorUid: 10156 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-12 02:08:03.926   519   758 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=72, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10156 RequestorUid: 10156 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-12 02:08:03.926   519   758 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=72, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10156 RequestorUid: 10156 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-12 02:08:03.926   519   758 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=72, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10156 RequestorUid: 10156 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-12 02:08:03.931   834  1816 I OpenGLRenderer: Davey! duration=1047ms; Flags=0, FrameTimelineVsyncId=4003, IntendedVsync=31581599836, Vsync=32531599798, InputEventId=0, HandleInputStart=32542909907, AnimationStart=32542910266, PerformTraversalsStart=32543036816, DrawStart=32544289189, FrameDeadline=32348266472, FrameInterval=32534614745, FrameStartTime=16666666, SyncQueued=32544356216, SyncStart=32544525304, IssueDrawCommandsStart=32544566083, SwapBuffers=32555743234, FrameCompleted=32629638131, DequeueBufferDuration=24733, QueueBufferDuration=172707, GpuCompleted=32629567264, SwapBuffersCompleted=32629638131, DisplayPresentTime=0, CommandSubmissionCompleted=32555743234, 
+12-12 02:08:03.933   519   765 D ConnectivityService: [100 WIFI] EVENT_NETWORK_INFO_CHANGED, going from CONNECTING to CONNECTING
+12-12 02:08:03.933   519   765 I ConnectivityService: Update score for net 100 : +TRANSPORT_PRIMARY
+12-12 02:08:03.935   519   765 D ConnectivityService: NetReassign [no changes] [c 0] [a 1] [i 1]
+12-12 02:08:03.936   519   765 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 0]
+12-12 02:08:03.943   337   374 I netd    : setProcSysNet(4, 2, wlan0, retrans_time_ms, 750) <0.06ms>
+12-12 02:08:03.943   337   374 I netd    : setProcSysNet(4, 2, wlan0, ucast_solicit, 5) <0.03ms>
+12-12 02:08:03.943   337   374 I netd    : setProcSysNet(4, 2, wlan0, mcast_resolicit, 3) <0.02ms>
+12-12 02:08:03.943   337   374 I netd    : setProcSysNet(6, 2, wlan0, retrans_time_ms, 750) <0.03ms>
+12-12 02:08:03.943   337   374 I netd    : setProcSysNet(6, 2, wlan0, ucast_solicit, 5) <0.02ms>
+12-12 02:08:03.944   337   374 I netd    : setProcSysNet(6, 2, wlan0, mcast_resolicit, 3) <0.01ms>
+12-12 02:08:03.944   337   374 I netd    : setProcSysNet(4, 2, wlan0, retrans_time_ms, 750) <0.01ms>
+12-12 02:08:03.944   337   374 I netd    : setProcSysNet(4, 2, wlan0, ucast_solicit, 10) <0.01ms>
+12-12 02:08:03.944   337   374 I netd    : setProcSysNet(6, 2, wlan0, retrans_time_ms, 750) <0.01ms>
+12-12 02:08:03.944   337   374 I netd    : setProcSysNet(6, 2, wlan0, ucast_solicit, 10) <0.01ms>
+--
+12-12 02:08:03.955   337   374 I netd    : networkAddInterface(100, wlan0) -> ServiceSpecificException(64, "Machine is not on the network") <0.04ms>
+12-12 02:08:03.956   519   758 E WifiStaIfaceAidlImpl: setDtimMultiplier failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-12 02:08:03.956   519   765 W ConnectivityService: Exception adding interface: android.os.ServiceSpecificException: Machine is not on the network (code 64)
+12-12 02:08:03.956   519   765 D CompatibilityChangeReporter: Compat change id reported: 186082280; UID 1000; state: ENABLED
+12-12 02:08:03.956   337   374 E Netd    : no such netId 100
+12-12 02:08:03.956   337   374 I netd    : networkAddRouteParcel(100, RouteInfoParcel{destination: fe80::/64, ifName: wlan0, nextHop: , mtu: 0}) -> ServiceSpecificException(64, "Machine is not on the network") <0.01ms>
+12-12 02:08:03.959  1047  1047 D ImsNrSaModeHandler: setNrSaDisablePolicy : NrSaDisablePolicy = 0, IsNrSaSupported = true
+12-12 02:08:03.960   519   765 W BestClock: java.time.DateTimeException: Missing network time fix
+12-12 02:08:03.960  1400  1400 I NearbySharing: NearbySharingService created [CONTEXT service_id=194 ]
+12-12 02:08:03.980   834   834 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-12 02:08:03.990  1400  1464 W bwft    : Succeeded but not registered: com.google.android.contacts#com.google.android.contacts [CONTEXT service_id=51 ]
+12-12 02:08:03.993  1400  2525 W .gms.persistent: Accessing hidden method Landroid/net/ConnectivityManager;->isNetworkTypeMobile(I)Z (max-target-p, reflection, denied)
+12-12 02:08:03.997   519   537 I ServiceWatcher: [HardwareActivityRecognitionProxy] connected to {com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService}
+12-12 02:08:04.004  2710  2710 V GraphicsEnvironment: Currently set values for:
+12-12 02:08:04.004  2710  2710 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-12 02:08:04.004  2710  2710 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-12 02:08:04.004  2710  2710 V GraphicsEnvironment: ANGLE GameManagerService for com.google.android.documentsui: false
+12-12 02:08:04.004  2710  2710 V GraphicsEnvironment: com.google.android.documentsui is not listed in per-application setting
+12-12 02:08:04.004  2710  2710 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-12 02:08:04.006   519   537 I ServiceWatcher: [RealLocationTimeZoneProviderProxy] connected to {com.google.android.gms/com.google.android.gms.geotimezone.GeoTimeZoneService}
+12-12 02:08:04.009  2228  2717 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10155; state: ENABLED
+12-12 02:08:04.015   337   374 I netd    : tetherGetStats() -> {[]} <0.27ms>
+12-12 02:08:04.018   519   765 W BestClock: java.time.DateTimeException: Missing network time fix
+12-12 02:08:04.021  1605  1933 I TrainerClient: Preparing to schedule training for population:aiai/sysimg/livetranslate session_name:livetranslate
+12-12 02:08:04.028  1605  1933 I AiAiFedAss: Ekho TTL succeeded.
+12-12 02:08:04.030  1605  2292 W AiAiFed : [AiAi SimpleStorage Federated Collection] Cancelling training failed [mode=FEDERATION, population=aiai/sysimg/livetranslate, session=livetranslate]
+12-12 02:08:04.030  1605  2292 W AiAiFed : java.lang.IllegalArgumentException: Unsupported response code3
+12-12 02:08:04.030  1605  2292 W AiAiFed : 	at hci.run(PG:38)
+12-12 02:08:04.030  1605  2292 W AiAiFed : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 02:08:04.030  1605  2292 W AiAiFed : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 02:08:04.030  1605  2292 W AiAiFed : 	at java.lang.Thread.run(Thread.java:1012)
+12-12 02:08:04.030  1605  2290 W AiAiFed : [AiAi SimpleStorage Federated Collection] Cancelling training failed [mode=FEDERATION, population=aiai/sysimg/livetranslate, session=livetranslate]
+12-12 02:08:04.030  1605  2290 W AiAiFed : qhi: UNKNOWN
+12-12 02:08:04.030  1605  2290 W AiAiFed : 	at qhg.i(Unknown Source:2)
+12-12 02:08:04.030  1605  2290 W AiAiFed : 	at qur.Q(PG:2)
+12-12 02:08:04.030  1605  2290 W AiAiFed : 	at qkv.a(PG:3)
+12-12 02:08:04.030  1605  2290 W AiAiFed : 	at qlo.run(PG:2)
+12-12 02:08:04.030  1605  2290 W AiAiFed : 	at qqt.run(PG:2)
+12-12 02:08:04.030  1605  2290 W AiAiFed : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 02:08:04.030  1605  2290 W AiAiFed : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 02:08:04.030  1605  2290 W AiAiFed : 	at java.lang.Thread.run(Thread.java:1012)
+12-12 02:08:04.031  1520  1891 I ShortcutsDataManager: AbstractContentDataManager.importRecords():338 importRecords() : Success : Count = 0
+12-12 02:08:04.055  2594  2594 I VoiceDataDownloader: voicesToFetch en-us
+12-12 02:08:04.055  2594  2594 I VoiceDataDownloader: fetchVoiceInternal en-us
+12-12 02:08:04.065  2594  2594 I GoogleTTSServiceImpl: currentLocale = en-US
+12-12 02:08:04.065  2768  2768 I .android.dialer: Using CollectorTypeCC GC.
+12-12 02:08:04.066  2768  2768 W .android.dialer: Unexpected CPU variant for x86: x86_64.
+--
+12-12 02:08:04.214  1047  1047 W Telephony: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: code: 1
+12-12 02:08:04.214  1047  1047 I Telephony: isRttCurrentlySupported -- regular acct, hasVoiceAvailability: false
+12-12 02:08:04.214  1047  1047 I Telephony:  isRttSupported: false
+12-12 02:08:04.214  1047  1047 I Telephony:  alwaysAllowWhileRoaming: false
+12-12 02:08:04.214  1047  1047 I Telephony:  isRoaming: false
+12-12 02:08:04.214  1047  1047 I Telephony:  isOnWfc: false
+12-12 02:08:04.215  1450  2612 W ProviderHelper: Unknown dynamite feature providerinstaller.dynamite
+12-12 02:08:04.215  1450  2612 I DynamiteModule: Considering local module com.google.android.gms.providerinstaller.dynamite:1 and remote module com.google.android.gms.providerinstaller.dynamite:0
+12-12 02:08:04.215  1450  2612 I DynamiteModule: Selected local version of com.google.android.gms.providerinstaller.dynamite
+12-12 02:08:04.216   519   758 I WifiClientModeImpl[23821:wlan0]: Update current security type to 0
+12-12 02:08:04.220   519  2174 D CompatibilityChangeReporter: Compat change id reported: 161145287; UID 10098; state: ENABLED
+12-12 02:08:04.222  2710  2710 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 10098; state: ENABLED
+12-12 02:08:04.224   519   758 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.sendStickyBroadcast:1626 com.android.server.wifi.ClientModeImpl.sendNetworkChangeBroadcast:3008 com.android.server.wifi.ClientModeImpl.lambda$sendNetworkChangeBroadcastWithCurrentState$14:2985 com.android.server.wifi.ClientModeImpl.$r8$lambda$q-j88Pjw4gROgoJFr8wBlBVbuJI:0 com.android.server.wifi.ClientModeImpl$$ExternalSyntheticLambda4.send:0 
+12-12 02:08:04.226   519   758 E WifiStaIfaceAidlImpl: installApfPacketFilter failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-12 02:08:04.227   519   758 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.sendStickyBroadcast:1626 com.android.server.wifi.ClientModeImpl.sendNetworkChangeBroadcast:3008 com.android.server.wifi.ClientModeImpl.lambda$sendNetworkChangeBroadcastWithCurrentState$14:2985 com.android.server.wifi.ClientModeImpl.$r8$lambda$q-j88Pjw4gROgoJFr8wBlBVbuJI:0 com.android.server.wifi.ClientModeImpl$$ExternalSyntheticLambda4.send:0 
+12-12 02:08:04.227   337   374 E Netd    : no such netId 100
+12-12 02:08:04.227   337   374 I netd    : networkAddRouteParcel(100, RouteInfoParcel{destination: 10.0.2.0/24, ifName: wlan0, nextHop: , mtu: 0}) -> ServiceSpecificException(64, "Machine is not on the network") <0.03ms>
+12-12 02:08:04.228   519   765 E ConnectivityService: Exception in networkAddRouteParcel for non-gateway: android.os.ServiceSpecificException: Machine is not on the network (code 64)
+12-12 02:08:04.228   337   374 E Netd    : no such netId 100
+12-12 02:08:04.228   337   374 I netd    : networkAddRouteParcel(100, RouteInfoParcel{destination: 0.0.0.0/0, ifName: wlan0, nextHop: 10.0.2.2, mtu: 0}) -> ServiceSpecificException(64, "Machine is not on the network") <0.01ms>
+12-12 02:08:04.228   519   765 E ConnectivityService: Exception in networkAddRouteParcel for gateway: android.os.ServiceSpecificException: Machine is not on the network (code 64)
+12-12 02:08:04.228   519   765 D ConnectivityService: Setting DNS servers for network 100 to [/10.0.2.3, /10.0.2.4, /10.0.2.5]
+12-12 02:08:04.228   519   765 W BroadcastLoopers: Found previously unknown looper Thread[ConnectivityServiceThread,5,main]
+12-12 02:08:04.228   519   765 D ConnectivityService: [100 WIFI] EVENT_NETWORK_INFO_CHANGED, going from CONNECTING to CONNECTED
+12-12 02:08:04.228   337   374 I netd    : networkCreate(NativeNetworkConfig{netId: 100, networkType: PHYSICAL, permission: 0, secure: false, vpnType: -1, excludeLocalRoutes: false}) <0.01ms>
+12-12 02:08:04.232   337   374 I netd    : createNetworkCache(100) <1.79ms>
+12-12 02:08:04.234   519   765 D DnsManager: sendDnsConfigurationForNetwork(100, [10.0.2.3, 10.0.2.4, 10.0.2.5], [], 1800, 25, 8, 64, 0, 0, , [])
+12-12 02:08:04.235   337   374 I resolv  : resolv_set_nameservers: netid = 100, addr = 10.0.2.3
+12-12 02:08:04.235   337   374 I resolv  : resolv_set_nameservers: netid = 100, addr = 10.0.2.4
+12-12 02:08:04.235   337   374 I resolv  : resolv_set_nameservers: netid = 100, addr = 10.0.2.5
+12-12 02:08:04.235   337   374 I netd    : DnsResolverService::setResolverConfiguration(100, [10.0.2.3, 10.0.2.4, 10.0.2.5], [], 1800, 25, 8, 64, 0, 0, "", []) -> (0) (0.1ms)
+12-12 02:08:04.235   337   374 I netd    : setResolverConfiguration(ResolverParamsParcel{netId: 100, sampleValiditySeconds: 1800, successThreshold: 25, minSamples: 8, maxSamples: 64, baseTimeoutMsec: 0, retryCount: 0, servers: [10.0.2.3, 10.0.2.4, 10.0.2.5], domains: [], tlsName: , tlsServers: [], tlsFingerprints: [], caCertificate: , tlsConnectTimeoutMs: 0, resolverOptions: (null), transportTypes: [1]}) <0.14ms>
+12-12 02:08:04.235   337   374 I netd    : setNetworkAllowlist([NativeUidRangeConfig{netId: 100, uidRanges: [UidRangeParcel{start: 0, stop: 99999}], subPriority: 0}]) <0.00ms>
+12-12 02:08:04.235   519   765 W DnsManager: updatePrivateDns(100, PrivateDnsConfig{true:/[]})
+12-12 02:08:04.235   519   765 D ConnectivityService: Setting DNS servers for network 100 to [/10.0.2.3, /10.0.2.4, /10.0.2.5]
+12-12 02:08:04.235   519   765 D DnsManager: sendDnsConfigurationForNetwork(100, [10.0.2.3, 10.0.2.4, 10.0.2.5], [], 1800, 25, 8, 64, 0, 0, , [10.0.2.3, 10.0.2.4, 10.0.2.5])
+12-12 02:08:04.237   519   905 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-12 02:08:04.237   519   905 D PackageManager: Clear ephemeral installer activity
+12-12 02:08:04.237  2545  2545 D QueuedWork: waited: [<1: 0, <2: 0, <4: 0, <8: 0, <16: 0, <32: 0, <64: 0, <128: 0, <256: 0, <512: 0, <1024: 1, <2048: 0, <4096: 0, <8192: 0, <16384: 0, >=16384: 0]
+12-12 02:08:04.239  1000  2831 D ApfFilter: (wlan0): begin monitoring
+12-12 02:08:04.242   337  2872 W resolv  : Validating DnsTlsServer 10.0.2.3 with mark 0xf0064
+--
+12-12 02:08:04.394  1719  2214 W A       : Exception while fetching versionCode for package[com.google.android.apps.tv.dreamx].
+12-12 02:08:04.394  1719  2214 W A       : android.content.pm.PackageManager$NameNotFoundException: com.google.android.apps.tv.dreamx
+12-12 02:08:04.394  1719  2214 W A       : 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:256)
+12-12 02:08:04.394  1719  2214 W A       : 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:216)
+12-12 02:08:04.394  1719  2214 W A       : 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:210)
+12-12 02:08:04.394  1719  2214 W A       : 	at com.google.android.apps.gsa.staticplugins.ad.h.d(PG:372)
+12-12 02:08:04.394  1719  2214 W A       : 	at com.google.android.apps.gsa.staticplugins.ad.h.a(PG:38)
+12-12 02:08:04.394  1719  2214 W A       : 	at com.google.android.apps.gsa.staticplugins.ad.p.a(PG:1)
+12-12 02:08:04.394  1719  2214 W A       : 	at com.google.android.libraries.gsa.k.a.f.a(PG:2)
+12-12 02:08:04.394  1719  2214 W A       : 	at com.google.common.util.concurrent.dx.a(PG:1)
+12-12 02:08:04.394  1719  2214 W A       : 	at com.google.common.util.concurrent.cv.run(PG:4)
+12-12 02:08:04.394  1719  2214 W A       : 	at com.google.common.util.concurrent.dz.run(PG:1)
+12-12 02:08:04.394  1719  2214 W A       : 	at com.google.android.libraries.i.ae.run(PG:1)
+12-12 02:08:04.394  1719  2214 W A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 02:08:04.394  1719  2214 W A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 02:08:04.394  1719  2214 W A       : 	at com.google.android.libraries.i.k.run(PG:2)
+12-12 02:08:04.394  1719  2214 W A       : 	at com.google.android.libraries.i.p.run(PG:4)
+12-12 02:08:04.394  1719  2214 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-12 02:08:04.394  1719  2214 W A       : Failed to fetch versionCode for package[com.google.android.apps.tv.dreamx].
+12-12 02:08:04.401  1047  1047 I PhoneInterfaceManager: setVoiceServiceStateOverride: subId=1, phone=Handler (com.android.internal.telephony.GsmCdmaPhone) {ba70e13}, hasService=false, callingPackage=com.android.server.telecom
+12-12 02:08:04.404   519   533 D WifiMemoryStoreImpl: Set cluster G4ed88842d5ea4447 for W4ed88842d5ea4447: SUCCESS
+12-12 02:08:04.410  1047  1047 I ImsResolver: Received Carrier Config Changed for SlotId: 0, SubId: 1, sim state: 5
+12-12 02:08:04.418  1719  2214 W A       : Exception while fetching versionCode for package[com.google.android.apps.tv.launcherx].
+12-12 02:08:04.418  1719  2214 W A       : android.content.pm.PackageManager$NameNotFoundException: com.google.android.apps.tv.launcherx
+12-12 02:08:04.418  1719  2214 W A       : 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:256)
+12-12 02:08:04.418  1719  2214 W A       : 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:216)
+12-12 02:08:04.418  1719  2214 W A       : 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:210)
+12-12 02:08:04.418  1719  2214 W A       : 	at com.google.android.apps.gsa.staticplugins.ad.h.d(PG:372)
+12-12 02:08:04.418  1719  2214 W A       : 	at com.google.android.apps.gsa.staticplugins.ad.h.a(PG:38)
+12-12 02:08:04.418  1719  2214 W A       : 	at com.google.android.apps.gsa.staticplugins.ad.p.a(PG:1)
+12-12 02:08:04.418  1719  2214 W A       : 	at com.google.android.libraries.gsa.k.a.f.a(PG:2)
+12-12 02:08:04.418  1719  2214 W A       : 	at com.google.common.util.concurrent.dx.a(PG:1)
+12-12 02:08:04.418  1719  2214 W A       : 	at com.google.common.util.concurrent.cv.run(PG:4)
+12-12 02:08:04.418  1719  2214 W A       : 	at com.google.common.util.concurrent.dz.run(PG:1)
+12-12 02:08:04.418  1719  2214 W A       : 	at com.google.android.libraries.i.ae.run(PG:1)
+12-12 02:08:04.418  1719  2214 W A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 02:08:04.418  1719  2214 W A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 02:08:04.418  1719  2214 W A       : 	at com.google.android.libraries.i.k.run(PG:2)
+12-12 02:08:04.418  1719  2214 W A       : 	at com.google.android.libraries.i.p.run(PG:4)
+12-12 02:08:04.418  1719  2214 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-12 02:08:04.418  1719  2214 W A       : Failed to fetch versionCode for package[com.google.android.apps.tv.launcherx].
+12-12 02:08:04.423  2517  2766 E .apps.wallpaper: Invalid resource ID 0x00000000.
+12-12 02:08:04.426  1047  1338 D ImsResolver: updateBoundDeviceServices: called
+12-12 02:08:04.428  1047  1338 I ImsResolver: updateBoundServices - carrier package changed:  -> com.google.android.ims on slot 0, hasConfigChanged=false
+--
+12-12 02:08:04.538   519   765 W BestClock: java.time.DateTimeException: Missing network time fix
+12-12 02:08:04.540   337  2901 W resolv  : Validating DnsTlsServer 10.0.2.5 with mark 0xf0064
+12-12 02:08:04.543  2517  2766 W DownloadLiveWallpaperInfo: Can't get to be installed with null ContentProviderClient
+12-12 02:08:04.543  2517  2766 E .apps.wallpaper: Invalid resource ID 0x00000000.
+12-12 02:08:04.546  2517  2766 E LiveWallpaperInfo: Found a null resolve info
+12-12 02:08:04.546  2517  2766 E LiveWallpaperInfo: Found a null resolve info
+12-12 02:08:04.546  2517  2766 E LiveWallpaperInfo: Found a null resolve info
+12-12 02:08:04.546  2517  2766 E LiveWallpaperInfo: Found a null resolve info
+12-12 02:08:04.546  2517  2766 E LiveWallpaperInfo: Found a null resolve info
+12-12 02:08:04.546  2517  2766 E LiveWallpaperInfo: Found a null resolve info
+12-12 02:08:04.546  2517  2766 E LiveWallpaperInfo: Found a null resolve info
+12-12 02:08:04.546  2517  2766 E LiveWallpaperInfo: Found a null resolve info
+12-12 02:08:04.546  2517  2766 E LiveWallpaperInfo: Found a null resolve info
+12-12 02:08:04.546  2517  2766 E LiveWallpaperInfo: Found a null resolve info
+12-12 02:08:04.546  2517  2766 E LiveWallpaperInfo: Found a null resolve info
+12-12 02:08:04.546  2517  2766 E LiveWallpaperInfo: Found a null resolve info
+12-12 02:08:04.546  2517  2766 E LiveWallpaperInfo: Found a null resolve info
+12-12 02:08:04.546  2517  2766 E LiveWallpaperInfo: Found a null resolve info
+12-12 02:08:04.546  2517  2766 E LiveWallpaperInfo: Found a null resolve info
+12-12 02:08:04.547  2517  2766 E ActivityThread: Failed to find provider info for com.google.pixel.livewallpaper.provider
+12-12 02:08:04.557  2517  2766 W DownloadLiveWallpaperInfo: Can't get to be installed with null ContentProviderClient
+--
+12-12 02:08:04.613   519   765 W BestClock: java.time.DateTimeException: Missing network time fix
+12-12 02:08:04.614   519   765 D ConnectivityService: Switching to new default network for: uid/pid:1000/519 activeRequest: 1 callbackRequest: 1 [NetworkRequest [ REQUEST id=1, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]] callback flags: 1 order: 2147483647 using NetworkAgentInfo{network{100}  handle{432902426637}  ni{WIFI CONNECTED extra: } created=2026-12-12T02:08:03.739Z Score(Policies : TRANSPORT_PRIMARY&IS_UNMETERED ; KeepConnected : 0)  created 32940  lp{{InterfaceName: wlan0 LinkAddresses: [ fe80::e6d6:9f20:a8f1:a34d/64,10.0.2.16/24 ] DnsAddresses: [ /10.0.2.3,/10.0.2.4,/10.0.2.5 ] Domains: null MTU: 0 ServerAddress: /10.0.2.2 TcpBufferSizes: 524288,1048576,2097152,262144,524288,1048576 Routes: [ fe80::/64 -> :: wlan0 mtu 0,10.0.2.0/24 -> 0.0.0.0 wlan0 mtu 0,0.0.0.0/0 -> 10.0.2.2 wlan0 mtu 0 ]}}  nc{[ Transports: WIFI Capabilities: NOT_METERED&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_ROAMING&FOREGROUND&NOT_CONGESTED&NOT_SUSPENDED&NOT_VCN_MANAGED LinkUpBandwidth>=12000Kbps LinkDnBandwidth>=30000Kbps Specifier: <WifiNetworkAgentSpecifier [WifiConfiguration=, SSID="AndroidWifi", BSSID=02:15:b2:00:00:01, band=1, mMatchLocalOnlySpecifiers=false]> TransportInfo: <SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: 1, RSSI: -50, Link speed: 2Mbps, Tx Link speed: 2Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: -1Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>> SignalStrength: -50 OwnerUid: 10157 AdminUids: [10157] SSID: "AndroidWifi" UnderlyingNetworks: Null]}  factorySerialNumber=5}
+12-12 02:08:04.614   337   374 I netd    : networkSetDefault(100) <0.06ms>
+12-12 02:08:04.619   519   758 E WifiStaIfaceAidlImpl: stopRssiMonitoring failed with service-specific exception: android.os.ServiceSpecificException:  (code 5)
+12-12 02:08:04.621   519  1908 W ContentProviderHelper: Slow operation: 57ms so far, now at getContentProviderImpl: after updateLruProcess
+12-12 02:08:04.621   519  1908 W ContentProviderHelper: Slow operation: 57ms so far, now at getContentProviderImpl: before updateOomAdj
+12-12 02:08:04.621   519  1908 W ContentProviderHelper: Slow operation: 57ms so far, now at getContentProviderImpl: after updateOomAdj
+12-12 02:08:04.621   519  1908 W ContentProviderHelper: Slow operation: 57ms so far, now at getContentProviderImpl: done!
+12-12 02:08:04.623  1719  2352 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-12 02:08:04.623  1450  1468 V Backup  : [GmsBackupTransport] currentDestinationString: null
+12-12 02:08:04.625   519  1620 D BackupTransportManager: [UserID:0] Transport com.google.android.gms/.backup.BackupTransportService registered
+12-12 02:08:04.625   519  1620 D BackupManagerService: [UserID:0] Transport com.google.android.gms/.backup.BackupTransportService registered 5629ms after first request (delay = 3000ms)
+12-12 02:08:04.630  2768  2768 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10128; state: ENABLED
+12-12 02:08:04.630  2768  2768 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10128; state: DISABLED
+12-12 02:08:04.631  2710  2883 W oid.documentsui: Long monitor contention with owner pool-2-thread-1 (2869) at void com.android.documentsui.roots.ProvidersCache$MultiProviderUpdateTask.handleDocumentsProvider(android.content.pm.ProviderInfo, com.android.documentsui.base.UserId)(ProvidersCache.java:645) waiters=3 in void com.android.documentsui.roots.ProvidersCache$MultiProviderUpdateTask.handleDocumentsProvider(android.content.pm.ProviderInfo, com.android.documentsui.base.UserId) for 152ms
+12-12 02:08:04.632  1400  1471 W bwft    : Succeeded but not registered: com.google.android.libraries.search.device#com.google.android.tts [CONTEXT service_id=51 ]
+12-12 02:08:04.633   519   592 D CompatibilityChangeReporter: Compat change id reported: 170503758; UID 10128; state: ENABLED
+12-12 02:08:04.634  1450  2612 I GmsModuleFndr: Beginning GMS chimera module scan
+12-12 02:08:04.634  1047  1047 W FeatureConnection: getRegistrationTech: ImsRegistration is null
+12-12 02:08:04.635  1047  1047 I ImsExternalCallTracker: handleVideoCapabilitiesChanged : isVideoCapable = false
+12-12 02:08:04.635  1047  1047 D ImsExternalCallTracker: refreshCallPullState
+12-12 02:08:04.635  1047  1047 I Telephony: handleVideoCapabilitesChanged. Video capability - false
+12-12 02:08:04.637  1047  1047 D Telephony: isEmergencyPreferredAccount: subId=1, activeData=1
+12-12 02:08:04.637  1047  1047 D Telephony: isEmergencyPreferredAccount: Device does not require preference.
+12-12 02:08:04.637  1047  1047 W Telephony: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: code: 1
+12-12 02:08:04.637  1047  1047 I Telephony: isRttCurrentlySupported -- regular acct, hasVoiceAvailability: false
+12-12 02:08:04.637  1047  1047 I Telephony:  isRttSupported: false
+12-12 02:08:04.637  1047  1047 I Telephony:  alwaysAllowWhileRoaming: false
+12-12 02:08:04.637  1047  1047 I Telephony:  isRoaming: false
+12-12 02:08:04.637  1047  1047 I Telephony:  isOnWfc: false
+12-12 02:08:04.640  1400  1471 W bwft    : Succeeded but not registered: com.google.android.apps.search.transcription.device#com.google.android.tts [CONTEXT service_id=51 ]
+12-12 02:08:04.652  1400  1471 W bwft    : Succeeded but not registered: com.google.android.apps.search.transcription.uidevice#com.google.android.tts [CONTEXT service_id=51 ]
+12-12 02:08:04.653  1400  1471 W bwft    : Succeeded but not registered: com.google.android.libraries.consentverifier#com.google.android.tts [CONTEXT service_id=51 ]
+12-12 02:08:04.655  1400  1471 E bwfc    : Phenotype API error. Event # edax@92743682, EventCode: 5 [CONTEXT service_id=51 ]
+12-12 02:08:04.655  1400  1471 E bwfc    : bwdx: 29503
+12-12 02:08:04.655  1400  1471 E bwfc    : 	at bwft.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-12 02:08:04.655  1400  1471 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-12 02:08:04.655  1400  1471 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-12 02:08:04.655  1400  1471 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-12 02:08:04.655  1400  1471 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-12 02:08:04.655  1400  1471 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-12 02:08:04.655  1400  1471 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-12 02:08:04.655  1400  1471 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-12 02:08:04.655  1400  1471 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-12 02:08:04.655  1400  1471 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+--
+12-12 02:08:04.655  1400  1471 W AsyncOperation: OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+12-12 02:08:04.655  1400  1471 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-12 02:08:04.655  1400  1471 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-12 02:08:04.655  1400  1471 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-12 02:08:04.655  1400  1471 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-12 02:08:04.655  1400  1471 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-12 02:08:04.655  1400  1471 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-12 02:08:04.655  1400  1471 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-12 02:08:04.655  1400  1471 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 02:08:04.655  1400  1471 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 02:08:04.655  1400  1471 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-12 02:08:04.655  1400  1471 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 02:08:04.661  1450  1450 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+12-12 02:08:04.665  1450  1450 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+12-12 02:08:04.674  1736  2918 I FA      : App measurement disabled via the manifest
+12-12 02:08:04.674  1091  1139 D LoaderTask: load widgets
+12-12 02:08:04.674   519  2380 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10149; state: DISABLED
+12-12 02:08:04.675   519   548 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10149; state: ENABLED
+12-12 02:08:04.676  1091  1139 D LoaderTask: bindWidgets
+12-12 02:08:04.676  1091  1139 D LoaderTask: save widgets in icon cache
+12-12 02:08:04.678  1400  1464 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(6, com.google.android.libraries.consentverifier#com.google.android.tts) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+--
+12-12 02:08:04.746   519   765 W BestClock: java.time.DateTimeException: Missing network time fix
+12-12 02:08:04.747  1047  1047 I CallNotifier: onCallForwardingIndicatorChanged(): subId=1, visible=N
+12-12 02:08:04.747  1047  1047 D CallNotifier: updatePhoneStateListeners: update CF notifications.
+12-12 02:08:04.747  1047  1047 I NotificationMgr: updateCfi: subId= 1, visible=N
+12-12 02:08:04.747  1400  1464 W bwft    : Succeeded but not registered: com.google.android.libraries.search.audio.device#com.google.android.tts [CONTEXT service_id=51 ]
+12-12 02:08:04.747  2594  2845 I VoiceDataDownloader: fetch bundled voice en-us
+12-12 02:08:04.747  2594  2845 I VoiceDataDownloader: fetchVoiceInternal en-us
+12-12 02:08:04.750  1047  1047 I NotificationMgr: updateMwi(): subId 1 update to false
+12-12 02:08:04.759   519  1393 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10098. pid: 2710
+12-12 02:08:04.760  2710  2710 W PreBootReceiver: Can't get valid overlay info
+12-12 02:08:04.761  2710  2710 D DocumentsApplication: OverlayManager.setEnabled() result: true
+12-12 02:08:04.761   519   537 I PreBootBroadcaster: Pre-boot of {com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher} for user 0
+12-12 02:08:04.769  2768  2768 D nativeloader: Configuring product-clns-8 for unbundled product apk /product/priv-app/GoogleDialer/GoogleDialer.apk. target_sdk_version=33, uses_libraries=, library_path=/product/priv-app/GoogleDialer/lib/x86_64:/product/priv-app/GoogleDialer/GoogleDialer.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.dialer:/product/lib64:/system/product/lib64
+12-12 02:08:04.776  1047  1047 D TelephonyProvider: subId:1 mccmnc=310260 carrierId=1, match current APN size:  1
+12-12 02:08:04.777   519   920 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10133; state: DISABLED
+12-12 02:08:04.779  1450  2612 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-12 02:08:04.782   519   920 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 10133; state: DISABLED
+12-12 02:08:04.782  1047  1047 D TelephonyProvider: match MNO APN: 1
+12-12 02:08:04.782  1719  2203 I DynamiteModule: Considering local module com.google.android.gms.cronet_dynamite:0 and remote module com.google.android.gms.cronet_dynamite:2411
+12-12 02:08:04.784   519  2174 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-12 02:08:04.784   519  2174 D PackageManager: Clear ephemeral installer activity
+--
+12-12 02:08:04.848   519   765 W BestClock: java.time.DateTimeException: Missing network time fix
+12-12 02:08:04.851   519  2380 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-12 02:08:04.851  1450  1468 W SQLiteLog: (28) double-quoted string literal: "1796868484850"
+12-12 02:08:04.851  1450  1468 W SQLiteLog: (28) double-quoted string literal: "1"
+12-12 02:08:04.854   519  2380 D PackageManager: Clear ephemeral installer activity
+12-12 02:08:04.855   519   519 I AS.AudioService: onSubscriptionsChanged()
+12-12 02:08:04.855   519   756 W BestClock: java.time.DateTimeException: Missing network time fix
+12-12 02:08:04.855   519   756 W BestClock: java.time.DateTimeException: Missing network time fix
+12-12 02:08:04.860  1000  1021 D UpstreamNetworkMonitor: New default Internet network: 100
+12-12 02:08:04.861   519   771 E AppOps  : attributionTag VCN not declared in manifest of android
+12-12 02:08:04.861   519  1434 D CompatibilityChangeReporter: Compat change id reported: 157233955; UID 1000; state: ENABLED
+12-12 02:08:04.864  2594  2865 I SP      : Successfully got manifest for ttsvoices-manifest: manifests:ttsvoices-1842
+12-12 02:08:04.866   519   756 W BestClock: java.time.DateTimeException: Missing network time fix
+12-12 02:08:04.866   519  2423 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-12 02:08:04.866   519  2423 D PackageManager: Clear ephemeral installer activity
+12-12 02:08:04.866  1047  1047 D MultiSimSettingController: notifySubscriptionInfoChanged
+12-12 02:08:04.867   519   790 D NetworkTimeUpdateService: New default network 100; checking time.
+12-12 02:08:04.870   519   765 D ConnectivityService: Sending CONNECTED broadcast for type 1 [100 WIFI] isDefaultNetwork=true
+12-12 02:08:04.870   519   765 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.sendStickyBroadcast:1626 android.net.connectivity.com.android.server.ConnectivityService.sendStickyBroadcast:3278 android.net.connectivity.com.android.server.ConnectivityService.sendGeneralBroadcast:3248 android.net.connectivity.com.android.server.ConnectivityService.sendConnectedBroadcast:3221 android.net.connectivity.com.android.server.ConnectivityService.sendLegacyNetworkBroadcast:10126 
+12-12 02:08:04.880   519   765 D ConnectivityService: NetReassign [69 : null → 100, 51 : null → 100, 63 : null → 100, 53 : null → 100, 57 : null → 100, 38 : null → 100, 45 : null → 100, 40 : null → 100, 67 : null → 100, 7 : null → 100, 35 : null → 100, 49 : null → 100, 19 : null → 100, 60 : null → 100, 31 : null → 100, 47 : null → 100, 72 : null → 100, 22 : null → 100, 1 : null → 100, 33 : null → 100, 17 : null → 100, 43 : null → 100, 27 : null → 100, 65 : null → 100, 24 : null → 100, 14 : null → 100, 55 : null → 100] [c 0] [a 265] [i 1]
+12-12 02:08:04.887  2594  2848 I VoiceDataDownloader: Superpacks created and default voices checked.
+12-12 02:08:04.887  2594  2848 I VoiceDataManager: start to download voice en-us
+12-12 02:08:04.887  2594  2848 I VoiceDataDownloader: Download of en-us started.
+12-12 02:08:04.887  2594  2848 I VoiceDataManager: start to download voice en-us
+12-12 02:08:04.887  2594  2848 I VoiceDataDownloader: Download of en-us started.
+12-12 02:08:04.887  2594  2848 I VoiceDataDownloader: Download of en-us started.
+12-12 02:08:04.891   519   785 W BestClock: java.time.DateTimeException: Missing network time fix
+12-12 02:08:04.892  2594  2848 I VoiceDataDownloader: Registered slicing strategy for en-us
+12-12 02:08:04.892  2594  2848 I VoiceDataDownloader: Getting pack name en-us-x-multi-r53
+12-12 02:08:04.892  2594  2848 I VoiceDataDownloader: Adding pack en-us-x-multi-r53 to superpack.
+12-12 02:08:04.892  2594  2848 I VoiceDataDownloader: Getting pack name en-us-x-multi-seanet-r53
+12-12 02:08:04.892  2594  2848 I VoiceDataDownloader: Adding pack en-us-x-multi-seanet-r53 to superpack.
+12-12 02:08:04.892  2594  2848 I VoiceDataDownloader: Getting pack name en-us-x-afh-r53
+12-12 02:08:04.892  2594  2848 I VoiceDataDownloader: Adding pack en-us-x-afh-r53 to superpack.
+12-12 02:08:04.892  2594  2848 I VoiceDataDownloader: Getting pack name en-us-x-fis-r53
+12-12 02:08:04.892  2594  2848 I VoiceDataDownloader: Adding pack en-us-x-fis-r53 to superpack.
+12-12 02:08:04.892  2594  2848 I VoiceDataDownloader: Getting pack name en-us-x-afh-seanet-r53
+12-12 02:08:04.892  2594  2848 I VoiceDataDownloader: Adding pack en-us-x-afh-seanet-r53 to superpack.
+12-12 02:08:04.892  2594  2848 I VoiceDataDownloader: Getting pack name en-us-x-fis-seanet-r53
+12-12 02:08:04.892  2594  2848 I VoiceDataDownloader: Adding pack en-us-x-fis-seanet-r53 to superpack.
+12-12 02:08:04.893  2594  2848 I VoiceDataDownloader: Registered slicing strategy for en-us
+12-12 02:08:04.893  2594  2848 I VoiceDataDownloader: Getting pack name en-us-x-multi-r53

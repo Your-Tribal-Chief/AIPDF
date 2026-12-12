@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.allpdf.pro.EnginesTest" tests="36" failures="0" errors="0" skipped="0" time="27.937" timestamp="2026-12-12T02:09:53" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 14" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="a01_merge" classname="com.allpdf.pro.EnginesTest" time="0.138" />
+  <testcase name="a02_split" classname="com.allpdf.pro.EnginesTest" time="0.095" />
+  <testcase name="a03_remove" classname="com.allpdf.pro.EnginesTest" time="0.05" />
+  <testcase name="a04_extract" classname="com.allpdf.pro.EnginesTest" time="0.126" />
+  <testcase name="a05_organize" classname="com.allpdf.pro.EnginesTest" time="0.076" />
+  <testcase name="a06_rotate" classname="com.allpdf.pro.EnginesTest" time="0.052" />
+  <testcase name="b01_compress" classname="com.allpdf.pro.EnginesTest" time="0.278" />
+  <testcase name="b02_repair" classname="com.allpdf.pro.EnginesTest" time="0.329" />
+  <testcase name="b03_ocr" classname="com.allpdf.pro.EnginesTest" time="3.54" />
+  <testcase name="c01_images" classname="com.allpdf.pro.EnginesTest" time="0.053" />
+  <testcase name="c02_word" classname="com.allpdf.pro.EnginesTest" time="0.276" />
+  <testcase name="c03_ppt" classname="com.allpdf.pro.EnginesTest" time="0.228" />
+  <testcase name="c04_excel" classname="com.allpdf.pro.EnginesTest" time="0.077" />
+  <testcase name="c05_html" classname="com.allpdf.pro.EnginesTest" time="1.333" />
+  <testcase name="c06_htmlFile" classname="com.allpdf.pro.EnginesTest" time="0.755" />
+  <testcase name="d01_toImages" classname="com.allpdf.pro.EnginesTest" time="0.178" />
+  <testcase name="d02_toDocx" classname="com.allpdf.pro.EnginesTest" time="0.25" />
+  <testcase name="d03_toPptx" classname="com.allpdf.pro.EnginesTest" time="0.453" />
+  <testcase name="d04_toXlsx" classname="com.allpdf.pro.EnginesTest" time="0.228" />
+  <testcase name="d05_pdfa" classname="com.allpdf.pro.EnginesTest" time="1.08" />
+  <testcase name="d06_md" classname="com.allpdf.pro.EnginesTest" time="0.152" />
+  <testcase name="e01_resize" classname="com.allpdf.pro.EnginesTest" time="0.075" />
+  <testcase name="e02_crop" classname="com.allpdf.pro.EnginesTest" time="0.076" />
+  <testcase name="e03_numbers" classname="com.allpdf.pro.EnginesTest" time="0.08" />
+  <testcase name="e04_watermark" classname="com.allpdf.pro.EnginesTest" time="0.682" />
+  <testcase name="e05_edit" classname="com.allpdf.pro.EnginesTest" time="0.43" />
+  <testcase name="e06_forms" classname="com.allpdf.pro.EnginesTest" time="0.252" />
+  <testcase name="e07_banglaText" classname="com.allpdf.pro.EnginesTest" time="0.403" />
+  <testcase name="f00_textExtraction" classname="com.allpdf.pro.EnginesTest" time="0.125" />
+  <testcase name="f01_protectUnlock" classname="com.allpdf.pro.EnginesTest" time="0.556" />
+  <testcase name="f02_redact" classname="com.allpdf.pro.EnginesTest" time="0.225" />
+  <testcase name="f03_compare" classname="com.allpdf.pro.EnginesTest" time="1.034" />
+  <testcase name="g01_workflow" classname="com.allpdf.pro.EnginesTest" time="1.428" />
+  <testcase name="g02_summarize" classname="com.allpdf.pro.EnginesTest" time="0.126" />
+  <testcase name="openEveryTool" classname="com.allpdf.pro.UiSmokeTest" time="10.549" />
+  <testcase name="htmlFromActivity" classname="com.allpdf.pro.UiSmokeTest" time="1.283" />
+</testsuite>
