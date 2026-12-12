@@ -1,0 +1,400 @@
+12-12 02:08:08.183   556  1558 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Missing file: /data/system_ce/0/appsearch/icing/schema_dir/schema.pb
+12-12 02:08:08.184   556  1519 D ShortcutService: Found updated package com.google.android.apps.docs updateTime=1797041269716
+12-12 02:08:08.184   556  1519 D ShortcutService: rescanPackageIfNeeded 0@com.google.android.apps.docs, forceRescan=true , isNewApp=true
+12-12 02:08:08.185   556  1464 D ExplicitHealthCheckController: Getting health check requested packages
+12-12 02:08:08.186  1520  1520 V GraphicsEnvironment: Currently set values for:
+12-12 02:08:08.186  1520  1520 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-12 02:08:08.186  1520  1520 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-12 02:08:08.186  1520  1520 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-12 02:08:08.186  1520  1520 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-12 02:08:08.186   914   914 D QSPanel : setUsingHorizontalLayout: false, true
+12-12 02:08:08.186   556   644 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-12 02:08:08.187   556   644 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-12 02:08:08.187   556  1519 E system_server: No package ID 7f found for resource ID 0x7f080323.
+12-12 02:08:08.187   556  1519 E system_server: No package ID 7f found for resource ID 0x7f13069a.
+12-12 02:08:08.187   556  1519 E system_server: No package ID 7f found for resource ID 0x7f13069a.
+12-12 02:08:08.187   556  1519 E system_server: No package ID 7f found for resource ID 0x7f08031f.
+12-12 02:08:08.187   556  1519 E system_server: No package ID 7f found for resource ID 0x7f130698.
+12-12 02:08:08.187   556  1519 E system_server: No package ID 7f found for resource ID 0x7f130698.
+12-12 02:08:08.187   556  1519 E system_server: No package ID 7f found for resource ID 0x7f080321.
+12-12 02:08:08.187   556  1519 E system_server: No package ID 7f found for resource ID 0x7f130699.
+12-12 02:08:08.187   556  1519 E system_server: No package ID 7f found for resource ID 0x7f130699.
+--
+12-12 02:08:08.190   556  1558 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Missing file: /data/system_ce/0/appsearch/icing/schema_dir/schema.pb
+12-12 02:08:08.191   556  1558 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Missing file: /data/system_ce/0/appsearch/icing/schema_dir/schema.pb
+12-12 02:08:08.193   914   914 D QSPanel : setUsingHorizontalLayout: false, true
+12-12 02:08:08.193   914   914 D QSPanel : Reattaching media host: false, current com.android.systemui.qs.QSPanel{5a7daa3 I.E...... ......I. 0,0-0,0 #7f0a065a app:id/quick_settings_panel}, new com.android.systemui.qs.QSPanel{5a7daa3 I.E...... ......I. 0,0-0,0 #7f0a065a app:id/quick_settings_panel}
+12-12 02:08:08.195   914   914 D QuickQSPanel: setUsingHorizontalLayout: false, true
+12-12 02:08:08.195   914   914 D QuickQSPanel: Reattaching media host: false, current null, new com.android.systemui.qs.QuickQSPanel{daa87cc VFE...... ......I. 0,0-0,0 #7f0a0658 app:id/quick_qs_panel}
+12-12 02:08:08.195  1221  1221 I UsageReportingOptionsSt: User 0 is opted-in? false [CONTEXT service_id=41 ]
+12-12 02:08:08.197   556  1519 E system_server: No package ID 7f found for resource ID 0x7f0801e0.
+12-12 02:08:08.197   556  1519 E system_server: No package ID 7f found for resource ID 0x7f15034e.
+12-12 02:08:08.197   556  1519 E system_server: No package ID 7f found for resource ID 0x7f15034d.
+12-12 02:08:08.197   556  1519 D ShortcutService: Package com.google.android.dialer has 1 manifest shortcut(s), and 0 share target(s)
+12-12 02:08:08.197   556  1519 D ShortcutService: Package com.google.android.dialer added, version -1 -> 16046250
+12-12 02:08:08.197   556  1519 D ShortcutService: Package com.google.android.dialer: publishing manifest shortcuts
+12-12 02:08:08.197   556  1519 D ShortcutService: Found updated package com.google.android.devicelockcontroller updateTime=1797041270116
+12-12 02:08:08.197   556  1519 D ShortcutService: rescanPackageIfNeeded 0@com.google.android.devicelockcontroller, forceRescan=true , isNewApp=true
+12-12 02:08:08.200  1571  1571 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-12 02:08:08.202   556  1519 D ShortcutService: Package com.google.android.devicelockcontroller has 0 manifest shortcut(s), and 0 share target(s)
+12-12 02:08:08.202   556  1519 D ShortcutService: Found updated package com.android.internal.emulation.pixel_9_pro_fold updateTime=1797041268786
+12-12 02:08:08.202   556  1519 D ShortcutService: rescanPackageIfNeeded 0@com.android.internal.emulation.pixel_9_pro_fold, forceRescan=true , isNewApp=true
+12-12 02:08:08.202   556  1519 D ShortcutService: Package com.android.internal.emulation.pixel_9_pro_fold has 0 manifest shortcut(s), and 0 share target(s)
+12-12 02:08:08.202   556  1519 D ShortcutService: Found updated package com.google.android.apps.wellbeing updateTime=1797041269380
+12-12 02:08:08.202   556  1519 D ShortcutService: rescanPackageIfNeeded 0@com.google.android.apps.wellbeing, forceRescan=true , isNewApp=true
+--
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:203)
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$145.createService(SystemServiceRegistry.java:2120)
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:2231)
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1812)
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2241)
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:936)
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.isEthernetSupported(Tethering.java:1579)
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.makeSupportedDownstreams(Tethering.java:2562)
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateSupportedDownstreams(Tethering.java:2536)
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:549)
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Tethering.java:0)
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering$StateReceiver.onReceive(Tethering.java:1186)
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java:1814)
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.$r8$lambda$mcNAAl1SQ4MyJPyDg8TJ2x2h0Rk(Unknown Source:0)
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: 	at android.os.Looper.loop(Looper.java:317)
+12-12 02:08:08.472   987  1045 E SystemServiceRegistry: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+--
+12-12 02:08:08.646   556   864 W AppWidgetServiceImpl: Failed to read state: java.io.FileNotFoundException: /data/system/users/0/appwidgets.xml: open failed: ENOENT (No such file or directory)
+12-12 02:08:08.646  1520  1520 I InteractorInitializer: Initialized process com.google.android.googlequicksearchbox:interactor
+12-12 02:08:08.649   556   576 D CompatChangeReporter: Compat change id reported: 311208629; UID 10143; state: ENABLED
+12-12 02:08:08.649   556   864 V AppWidgetServiceImpl: Upgrading widget database from 0 to 1
+12-12 02:08:08.650  1608  1608 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/org.apache.http.legacy.jar
+12-12 02:08:08.652   556   556 V NotificationManagerService$NotificationAssistants: binding: Intent { act=android.service.notification.NotificationAssistantService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.common.notification.service.AiAiNotificationAssistantService (has extras) }
+12-12 02:08:08.653   556   871 I MR2ProviderWatcher: Enabling proxy for MediaRoute2ProviderService: ComponentInfo{com.google.android.gms/com.google.android.gms.cast.media.CastMediaRoute2ProviderService_Persistent}
+12-12 02:08:08.653   556  1445 I MediaSessionStack: addSession to bottom of stack | record: com.google.android.bluetooth/BluetoothMediaBrowserService/4 (userId=0)
+12-12 02:08:08.654   556  1519 D ShortcutService: Package com.android.systemui.auto_generated_rro_product__ has 0 manifest shortcut(s), and 0 share target(s)
+12-12 02:08:08.654  1086  1086 I Telephony: TelecomAccountRegistry$AccountEntry: registerPstnPhoneAccount: Registering account=[[ ] PhoneAccount: ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, E, UserHandle{0} Capabilities: CallProvider MultiUser PlaceEmerg SimSub  Audio Routes: BESW Schemes: tel voicemail  Extras: Bundle[{android.telecom.extra.SUPPORTS_VIDEO_CALLING_FALLBACK=true}] GroupId: *** SC Restrictions: [ ]] with Telecom. subId=-1
+12-12 02:08:08.655  1637  1637 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-12 02:08:08.655   556  1519 D ShortcutService: Found updated package com.google.android.health.connect.backuprestore updateTime=1797041270352
+12-12 02:08:08.658  1569  1569 D nativeloader: Configuring clns-shared-7 for other apk /system_ext/priv-app/MultiDisplayProvider/MultiDisplayProvider.apk. target_sdk_version=35, uses_libraries=, library_path=/system_ext/priv-app/MultiDisplayProvider/lib/x86_64:/system_ext/priv-app/MultiDisplayProvider/MultiDisplayProvider.apk!/lib/x86_64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.android.emulator.multidisplay:/system_ext/priv-app/MultiDisplayProvider:/system/lib64:/system_ext/lib64
+12-12 02:08:08.659   556  1519 D ShortcutService: rescanPackageIfNeeded 0@com.google.android.health.connect.backuprestore, forceRescan=true , isNewApp=true
+12-12 02:08:08.659   556  1519 D ShortcutService: Package com.google.android.health.connect.backuprestore has 0 manifest shortcut(s), and 0 share target(s)
+12-12 02:08:08.664   556  1519 D ShortcutService: Found updated package com.google.android.overlay.largescreenconfig updateTime=1797041268778
+12-12 02:08:08.664   556  1519 D ShortcutService: rescanPackageIfNeeded 0@com.google.android.overlay.largescreenconfig, forceRescan=true , isNewApp=true
+12-12 02:08:08.664   556  1519 D ShortcutService: Package com.google.android.overlay.largescreenconfig has 0 manifest shortcut(s), and 0 share target(s)
+12-12 02:08:08.667   556  1519 D ShortcutService: Found updated package com.android.providers.downloads updateTime=1797041269012
+12-12 02:08:08.667  1221  1516 W GoogleCertificates: GoogleCertificates has been initialized already
+12-12 02:08:08.668   556  1519 D ShortcutService: rescanPackageIfNeeded 0@com.android.providers.downloads, forceRescan=true , isNewApp=true
+--
+12-12 02:08:08.712   556  1558 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OmniDynamicInvocationParams/omni, dynamic_invocation) not found.
+12-12 02:08:08.714   556  1466 I Telecom : TelecomServiceImpl$1: registerPhoneAccount: account=[[ ] PhoneAccount: ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, E, UserHandle{0} Capabilities: CallProvider MultiUser PlaceEmerg SimSub  Audio Routes: BESW Schemes: tel voicemail  Extras: Bundle[{android.telecom.extra.SUPPORTS_VIDEO_CALLING_FALLBACK=true}] GroupId: *** SC Restrictions: [ ]]: TSI.rPA(cap)@ABg🔒
+12-12 02:08:08.714   556   556 V ConditionProviders: enabling condition provider for 0: ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.azr.impl.AzrConditionProviderService}
+12-12 02:08:08.714   556  1519 D ShortcutService: Package com.android.providers.downloads has 0 manifest shortcut(s), and 0 share target(s)
+12-12 02:08:08.714   556  1519 D ShortcutService: Found updated package com.android.mms.service updateTime=1797041268969
+12-12 02:08:08.714   556  1519 D ShortcutService: rescanPackageIfNeeded 0@com.android.mms.service, forceRescan=true , isNewApp=true
+12-12 02:08:08.715   556   556 V ConditionProviders: Not registering ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.azr.impl.AzrConditionProviderService} is already bound
+12-12 02:08:08.715   556   556 V NotificationManagerService$NotificationListeners: enabling notification listener for 0: ComponentInfo{com.google.android.apps.nexuslauncher/com.android.launcher3.notification.NotificationListener}
+12-12 02:08:08.715  1571  1571 V GraphicsEnvironment: Currently set values for:
+12-12 02:08:08.717  1571  1571 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-12 02:08:08.717  1571  1571 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-12 02:08:08.717  1571  1571 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-12 02:08:08.717  1571  1571 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-12 02:08:08.718   556   556 V NotificationManagerService$NotificationListeners: binding: Intent { act=android.service.notification.NotificationListenerService cmp=com.google.android.apps.nexuslauncher/com.android.launcher3.notification.NotificationListener (has extras) }
+12-12 02:08:08.719   556  1519 D ShortcutService: Package com.android.mms.service has 0 manifest shortcut(s), and 0 share target(s)
+12-12 02:08:08.719   556  1519 D ShortcutService: Found updated package com.android.companiondevicemanager updateTime=1797041269151
+12-12 02:08:08.719   556  1519 D ShortcutService: rescanPackageIfNeeded 0@com.android.companiondevicemanager, forceRescan=true , isNewApp=true
+12-12 02:08:08.719   556  1519 D ShortcutService: Package com.android.companiondevicemanager has 0 manifest shortcut(s), and 0 share target(s)
+12-12 02:08:08.720   556  1519 D ShortcutService: Found updated package com.android.htmlviewer updateTime=1797041269139
+12-12 02:08:08.720  1637  1637 D CompatChangeReporter: Compat change id reported: 202956589; UID 10170; state: ENABLED
+12-12 02:08:08.722  1183  1627 I AssistStateManagerGoogle: Sent LPH override to sysui: 450;1.0
+--
+12-12 02:08:08.898   556   828 E WifiChipAidlImpl: getMode failed with service-specific exception: android.os.ServiceSpecificException:  (code 5)
+12-12 02:08:08.898   397   408 W android.hardware.wifi-service: No active wlan interfaces in use! Using default
+12-12 02:08:08.898   397   408 E android.hardware.wifi-service: Unknown iface name: wlan0
+12-12 02:08:08.898   397   408 E android.hardware.wifi-service: Unknown iface name: wlan0
+12-12 02:08:08.906   556   828 I WifiVendorHal: Vendor Hal started successfully
+12-12 02:08:08.907   556   576 D CompatChangeReporter: Compat change id reported: 296060945; UID 10143; state: ENABLED
+12-12 02:08:08.907   556  1464 I MediaSessionStack: addSession to bottom of stack | record: com.google.android.bluetooth/BluetoothMediaBrowserService/5 (userId=0)
+12-12 02:08:09.099     0     0 I servicemanager: Caller(pid=556,uid=1000,sid=u:r:system_server:s0) Found android.hardware.wifi.IWifi/default in device VINTF manifest.
+12-12 02:08:08.920   556   828 E WifiChipAidlImpl: getMode failed with service-specific exception: android.os.ServiceSpecificException:  (code 5)
+12-12 02:08:08.923   397   408 W android.hardware.wifi-service: No active wlan interfaces in use! Using default
+12-12 02:08:08.923   397   408 E android.hardware.wifi-service: Unknown iface name: wlan0
+12-12 02:08:08.923   397   408 E android.hardware.wifi-service: Unknown iface name: wlan0
+12-12 02:08:08.927   556   828 I HalDevMgr: currentModeId=0, requestModeId=0, currentModeIdValid=false
+12-12 02:08:08.930  1571  1571 I CalendarProvider2: Created com.android.providers.calendar.CalendarAlarmManager@9eb31f8(com.android.providers.calendar.CalendarProvider2@2e06d1)
+12-12 02:08:08.939  1347  1562 W AppLinksIntentOperation: SC+ verification of app links not yet enabled [CONTEXT service_id=244 ]
+12-12 02:08:08.942   397   408 I android.hardware.wifi-service: Adding interface handle for wlan0
+12-12 02:08:08.942   397   408 W android.hardware.wifi-service: No active wlan interfaces in use! Using default
+12-12 02:08:08.942   397   408 E android.hardware.wifi-service: Failed to register radio mode change callback
+12-12 02:08:08.942   397   408 W android.hardware.wifi-service: No active wlan interfaces in use! Using default
+12-12 02:08:08.943   397   408 E android.hardware.wifi-service: Failed to get SupportedIfaceCombinations matrix from legacy HAL: NOT_SUPPORTED
+12-12 02:08:08.943   397   408 I android.hardware.wifi-service: Configured chip in mode 0
+12-12 02:08:08.943   397   408 W android.hardware.wifi-service: No active wlan interfaces in use! Using default
+12-12 02:08:08.943   397   408 W android.hardware.wifi-service: No active wlan interfaces in use! Using default
+12-12 02:08:08.943   556   828 I HalDevMgr: Chip info loaded successfully from the HAL
+12-12 02:08:08.947  1629  1629 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/org.apache.http.legacy.jar
+12-12 02:08:08.947   556  1519 E system_server: No package ID 7f found for resource ID 0x7f080bdc.
+12-12 02:08:08.947   556  1519 E system_server: No package ID 7f found for resource ID 0x7f152158.
+12-12 02:08:08.948   397   408 I android.hardware.wifi-service: Adding interface handle for wlan0
+12-12 02:08:08.948   397   408 E android.hardware.wifi-service: Failed to set DFS flag; DFS channels may be unavailable.
+--
+12-12 02:08:09.046   556   828 E WifiChipAidlImpl: getWifiChipCapabilities failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-12 02:08:09.046   556   828 D WifiNl80211Manager: Setting up interface for client mode: wlan0
+12-12 02:08:09.051  1183  1671 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-12 02:08:09.051   556   642 V ActivityTaskManager: Sending to IME proc com.google.android.inputmethod.latin new config {1.0 ?mcc0mnc [en_US] ldltr sw320dp w320dp h640dp 160dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 320, 640) mAppBounds=Rect(0, 0 - 320, 640) mMaxBounds=Rect(0, 0 - 320, 640) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.2 s.12 fontWeightAdjustment=0}
+12-12 02:08:09.052   504   504 I wificond: Current driver country code 00
+12-12 02:08:09.052   556  1466 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-12 02:08:09.052   556  1466 D PackageManager: Clear ephemeral installer activity
+12-12 02:08:09.052   504   504 I wificond: createClientInterface: wiphy_index 1 iface_name wlan0
+12-12 02:08:09.053   556   981 D WifiNl80211Manager: OnRegDomainChanged 00
+12-12 02:08:09.053   556   981 D WifiNative: onCountryCodeChanged: 00
+12-12 02:08:09.053   556   981 I WifiCountryCode: Receive onDriverCountryCodeChanged 00
+12-12 02:08:09.054   504   504 I wificond: create scanner for interface with index: 16
+12-12 02:08:09.054   504   504 I wificond: subscribe scan result for interface with index: 16
+12-12 02:08:09.056   504   504 I wificond: add channel type 0 support at wiphy index: 1
+12-12 02:08:09.057   504   504 I wificond: add channel type 1 support at wiphy index: 1
+12-12 02:08:09.058   360   390 I netd    : interfaceGetCfg(wlan0) -> {InterfaceConfigurationParcel{ifName: wlan0, hwAddr: 02:15:b2:00:00:00, ipv4Addr: 0.0.0.0, prefixLength: 0, flags: [up, broadcast, multicast]}} <0.22ms>
+12-12 02:08:09.058   556   828 I WifiNative: Interface state changed on Iface:{Name=wlan0,Id=0,Type=STA_SCAN}, isUp=true
+12-12 02:08:09.062   556   828 I WifiNative: Successfully setup Iface:{Name=wlan0,Id=0,Type=STA_SCAN}
+12-12 02:08:09.064  1467  1467 D WM-PackageManagerHelper: androidx.work.impl.background.systemjob.SystemJobService enabled
+12-12 02:08:09.064  1467  1467 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+12-12 02:08:09.065   556   828 E SupplicantStaIfaceHalAidlImpl: Can't call getKeyMgmtCapabilities, ISupplicantStaIface is null for iface=wlan0
+--
+12-12 02:08:09.080   556   828 E WifiChipAidlImpl: getSupportedRadioCombinations failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-12 02:08:09.081   556   828 E SupplicantStaIfaceHalAidlImpl: Can't call getWpaDriverCapabilities, ISupplicantStaIface is null for iface=wlan0
+12-12 02:08:09.084   556   666 I RoleService: Granting default roles...
+12-12 02:08:09.084   556   828 E WifiStaIfaceAidlImpl: getTwtCapabilities failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-12 02:08:09.085   556  1519 D ShortcutService: Found updated package com.android.cts.priv.ctsshim updateTime=1797041270078
+12-12 02:08:09.085   556  1519 D ShortcutService: rescanPackageIfNeeded 0@com.android.cts.priv.ctsshim, forceRescan=true , isNewApp=true
+12-12 02:08:09.085   556  1519 D ShortcutService: Package com.android.cts.priv.ctsshim has 0 manifest shortcut(s), and 0 share target(s)
+12-12 02:08:09.085   556  1519 D ShortcutService: Found updated package com.google.android.networkstack.tethering updateTime=1797041270062
+12-12 02:08:09.085   556  1519 D ShortcutService: rescanPackageIfNeeded 0@com.google.android.networkstack.tethering, forceRescan=true , isNewApp=true
+12-12 02:08:09.085   556  1519 D ShortcutService: Package com.google.android.networkstack.tethering has 0 manifest shortcut(s), and 0 share target(s)
+12-12 02:08:09.085   556  1519 D ShortcutService: Scheduling to save for 0
+12-12 02:08:09.086   556   642 W ActivityManager: Slow operation: 178ms so far, now at finishAttachApplicationInner: after mServices.attachApplicationLocked
+12-12 02:08:09.086  1467  1688 D WM-ForceStopRunnable: The default process name was not specified.
+12-12 02:08:09.086   556   642 W ActivityManager: Slow operation: 196ms so far, now at finishAttachApplicationInner: after dispatching broadcasts
+12-12 02:08:09.086  1467  1688 D WM-ForceStopRunnable: Performing cleanup operations.
+12-12 02:08:09.086   556  1559 D CompatChangeReporter: Compat change id reported: 323349338; UID 1000; state: ENABLED
+12-12 02:08:09.087   556  1033 W Role    : Default holder doesn't have required signing certificate: com.google.android.retaildemo:6547c73dee150c103980bfdffe55cc9a011d785dd694a5f99afd8205bcaf1f80
+12-12 02:08:09.087   556  1033 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-12 02:08:09.087   556   828 E WifiChipAidlImpl: getUsableChannels failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-12 02:08:09.089   556  1033 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-12 02:08:09.091  1344  1344 I ActivityThread: ApplicationInfo updating for com.google.android.inputmethod.latin, new timestamp: 32003
+12-12 02:08:09.091  1344  1344 I ActivityThread: assets removed: []
+12-12 02:08:09.091  1344  1344 I ActivityThread: assets added: [/data/resource-cache/com.android.systemui-neutral-N7At.frro, /data/resource-cache/com.android.systemui-accent-OKHD.frro, /data/resource-cache/com.android.systemui-dynamic-TsZb.frro]
+12-12 02:08:09.092   556   588 D CompatChangeReporter: Compat change id reported: 151861875; UID 1000; state: ENABLED
+12-12 02:08:09.093  1344  1344 I UserUnlockMonitor: UserUnlockMonitor.onReceive():113 onReceive(): Intent { act=android.intent.action.USER_UNLOCKED flg=0x50000010 (has extras) }
+12-12 02:08:09.096   556   828 E WifiChipAidlImpl: enableStaChannelForPeerNetwork failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-12 02:08:09.097   556   828 D WifiNative: setWifiNativeInterfaceEventCallback
+12-12 02:08:09.097   556   828 D WifiClientModeManager[33547:wlan0]: entering StartedState
+12-12 02:08:09.097   360   390 I netd    : interfaceGetCfg(wlan0) -> {InterfaceConfigurationParcel{ifName: wlan0, hwAddr: 02:15:b2:00:00:00, ipv4Addr: 0.0.0.0, prefixLength: 0, flags: [up, broadcast, multicast]}} <0.13ms>
+12-12 02:08:09.098   556   828 E WifiConfigManager: Cannot find network with networkId -1 or configKey "AndroidWifi"NONE or upgradable security type check
+12-12 02:08:09.107   366   366 D Zygote  : Forked child process 1689
+12-12 02:08:09.108  1520  1520 I c       : Scoped context discovery schemas: [ScopedContextSignal(id=activation-id, marshaller=ProtoScopedContextSignalMarshaller(extension=com.google.protobuf.bo@ba488c3), readerKey=com.google.bq.d.a.a.f.a.b@8bd540, writerKey=com.google.bq.d.a.a.f.a.c@6037c79), ScopedContextSignal(id=apa-canonical-id, marshaller=ProtoScopedContextSignalMarshaller(extension=com.google.protobuf.bo@dff0dbe), readerKey=com.google.bq.d.a.a.f.b.b@abcee1f, writerKey=com.google.bq.d.a.a.f.b.c@df9056c), ScopedContextSignal(id=product-id, marshaller=com.google.bq.d.a.a.f.d.h@366735, readerKey=com.google.bq.d.a.a.f.d.j@29a47ca, writerKey=com.google.bq.d.a.a.f.d.k@dcc4d3b)].
+12-12 02:08:09.110   556   828 E WifiConfigManager: Cannot find network with networkId -1 or configKey "AndroidWifi"NONE or upgradable security type check
+12-12 02:08:09.112   556  1559 D CompatChangeReporter: Compat change id reported: 151861875; UID 10091; state: ENABLED
+12-12 02:08:09.112   556   556 W Looper  : Drained
+12-12 02:08:09.112   556  1559 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10091, packageName = null, attributionTag = null, token = android.os.Binder@3c5216c, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-12 02:08:09.115  1183  1671 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-12 02:08:09.127  1065  1065 I PlayerSettingsManager: getPlayerRepeatMode: no active player
+12-12 02:08:09.127  1065  1065 I PlayerSettingsManager: getPlayerShuffleMode: no active player
+12-12 02:08:09.127  1065  1065 I PlayerSettingsManager: updateRemoteDevice: STATE_REPEAT_OFF, STATE_SHUFFLE_OFF
+12-12 02:08:09.127  1065  1065 I bluetooth: system/btif/avrcp/avrcp_service.cc:590 SendPlayerSettingsChanged: {attribute=PlayerAttribute::REPEAT : value=PlayerRepeatValue::OFF}, {attribute=PlayerAttribute::SHUFFLE : value=PlayerShuffleValue::OFF}
+12-12 02:08:09.130  1629  1629 V GraphicsEnvironment: Currently set values for:
+12-12 02:08:09.130  1629  1629 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-12 02:08:09.130  1629  1629 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-12 02:08:09.130  1629  1629 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-12 02:08:09.131  1629  1629 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+--
+12-12 02:08:09.310  1344  1692 W DataFileManager: java.io.FileNotFoundException: /data/user/0/com.google.android.inputmethod.latin/files/data_file_manager.pb: open failed: ENOENT (No such file or directory)
+12-12 02:08:09.310  1344  1692 W DataFileManager: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-12 02:08:09.310  1344  1692 W DataFileManager: 	at java.io.FileInputStream.<init>(FileInputStream.java:179)
+12-12 02:08:09.310  1344  1692 W DataFileManager: 	at android.app.ContextImpl.openFileInput(ContextImpl.java:774)
+12-12 02:08:09.310  1344  1692 W DataFileManager: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:251)
+12-12 02:08:09.310  1344  1692 W DataFileManager: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:251)
+12-12 02:08:09.310  1344  1692 W DataFileManager: 	at jgv.o(PG:12)
+12-12 02:08:09.310  1344  1692 W DataFileManager: 	at jgv.f(PG:2)
+12-12 02:08:09.310  1344  1692 W DataFileManager: 	at ccs.run(PG:693)
+12-12 02:08:09.310  1344  1692 W DataFileManager: 	at jdg.run(PG:52)
+12-12 02:08:09.310  1344  1692 W DataFileManager: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 02:08:09.310  1344  1692 W DataFileManager: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 02:08:09.310  1344  1692 W DataFileManager: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 02:08:09.310  1344  1692 W DataFileManager: 	at jcx.run(PG:8)
+12-12 02:08:09.310  1344  1692 W DataFileManager: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-12 02:08:09.310  1344  1692 W DataFileManager: 	at libcore.io.Linux.open(Native Method)
+12-12 02:08:09.310  1344  1692 W DataFileManager: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-12 02:08:09.310  1344  1692 W DataFileManager: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-12 02:08:09.310  1344  1692 W DataFileManager: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-12 02:08:09.310  1344  1692 W DataFileManager: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:8591)
+12-12 02:08:09.310  1344  1692 W DataFileManager: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-12 02:08:09.310  1344  1692 W DataFileManager: 	... 12 more
+12-12 02:08:09.313  1629  1629 I MultiDex: VM with version 2.1.0 has multidex support
+12-12 02:08:09.313  1629  1629 I MultiDex: Installing application
+12-12 02:08:09.313  1629  1629 I MultiDex: VM has multidex support, MultiDex support library is disabled.
+12-12 02:08:09.319  1344  1344 I TaskSchedulerFactory: TaskSchedulerFactory.get():35 Cancel all existing jobs because of apk upgrade.
+12-12 02:08:09.320  1344  1344 I IntentSafeguardApplication: IntentSafeguardApplication.getWorkManagerConfiguration():53 Customized configuration for WorkManager
+12-12 02:08:09.325   156   156 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-12 02:08:09.328  1183  1671 I Gralloc4: mapper 4.x is not supported
+12-12 02:08:09.328  1344  1704 I ShortcutsDataManager: ShortcutsDataManager.onContentChanged():72 onContentChanged()
+12-12 02:08:09.329  1344  1704 I ContactsDataManager: ContactsDataManager.onContentChanged():159 onContentChanged()
+12-12 02:08:09.332  1344  1704 I EmailDataManager: EmailDataManager.onContentChanged():118 onContentChanged()
+12-12 02:08:09.333  1467  1698 D CCodec  : [c2.goldfish.hevc.decoder] buffers are bound to CCodec for this session
+12-12 02:08:09.333  1467  1698 D CCodec  : Client requested ByteBuffer mode decoder w/o color format set: using default planar color format
+12-12 02:08:09.333  1467  1698 D CCodecConfig: no c2 equivalents for flags
+--
+12-12 02:08:09.723   556   828 E WifiStaIfaceAidlImpl: getTwtCapabilities failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-12 02:08:09.723   556   828 I WifiNative: Supported features is updated in config store: 116391864461951001
+12-12 02:08:09.723   556   828 E WifiChipAidlImpl: getUsableChannels failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-12 02:08:09.724  1497  1768 D nativeloader: Load libtextclassifier3_jni_agsa.so using ns product-clns-7 from class loader (caller=/product/priv-app/DevicePersonalizationPrebuiltPixel2021-aiai_20240329.00_RC16/DevicePersonalizationPrebuiltPixel2021-aiai_20240329.00_RC16.apk!classes2.dex): dlopen failed: library "libtextclassifier3_jni_agsa.so" not found
+12-12 02:08:09.728  1497  1768 D nativeloader: Load libtextclassifier3_jni_agsa.so using ns product-clns-7 from class loader (caller=/product/priv-app/DevicePersonalizationPrebuiltPixel2021-aiai_20240329.00_RC16/DevicePersonalizationPrebuiltPixel2021-aiai_20240329.00_RC16.apk!classes2.dex): dlopen failed: library "libtextclassifier3_jni_agsa.so" not found
+12-12 02:08:09.729  1497  1497 I AiAiLocation: Creating location tracker with config: LocationConfig(minUpdateIntervalSeconds=21600, minTravelDistanceMeters=100000)
+12-12 02:08:09.729  1497  1497 I AiAiTextClassifier: Updating text classifier flags in CutoffProvider.
+12-12 02:08:09.733  1344  1344 W NotificationCenter: NotificationCenter$ListenerData.notifyOnExecutor():672 Heavy notify work detected on UI thread: |kdl->lcx| takes 47ms
+12-12 02:08:09.734   556   828 I WifiNative: Successfully switched to connectivity mode on iface=Iface:{Name=wlan0,Id=0,Type=STA_CONNECTIVITY}
+12-12 02:08:09.734   556   828 D WifiClientModeManager[33547:wlan0]: entering ConnectModeState, starting ClientModeImpl
+12-12 02:08:09.738   556   828 D WifiNative: enableVerboseLogging false hal false
+12-12 02:08:09.738   556   828 D WifiScoreReport: setShouldReduceNetworkScore=false mNetworkAgent is null? true
+12-12 02:08:09.742   556   835 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 0]
+12-12 02:08:09.743  1344  1344 I MetricsProcessorProviderManager: MetricsProcessorProviderManager.onClearcutAdapterReady():111 onClearcutAdapterReady
+12-12 02:08:09.741  1467  1467 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@9189c37[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-12 02:08:09.747  1467  1467 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@9189c37[Locked by thread main]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-12 02:08:09.747  1467  1467 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@9189c37[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-12 02:08:09.747   556   828 D WifiScanRequestProxy: Sending scan available broadcast: true
+12-12 02:08:09.749   556   828 I WifiScanRequestProxy: Scanning is enabled
+12-12 02:08:09.749   556   828 I WifiScanRequestProxy: Scanning for hidden networks is enabled
+12-12 02:08:09.750  1344  1344 I MetricsProcessorProviderManager: MetricsProcessorProviderManager.onClearcutAdapterReady():114 Stop caching metrics after clearcut and available modules ready.
+12-12 02:08:09.751   556   828 E WifiChipAidlImpl: setMultiStaUseCase failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-12 02:08:09.751  1344  1344 I MetricsManager: MetricsManager.maybeStopCaching():445 Stop caching metrics.
+12-12 02:08:09.753  1344  1344 W FeatureSplitObservationModule: FeatureSplitObservationModule.requestDeferredInstallImpl$lambda$1():105 Failed in installing tenoranimation_feature_split.
+12-12 02:08:09.753  1344  1344 W FeatureSplitObservationModule: olg: Failed to bind to the service.
+12-12 02:08:09.753  1344  1344 W FeatureSplitObservationModule: 	at okz.b(PG:128)
+12-12 02:08:09.753  1344  1344 W FeatureSplitObservationModule: 	at okw.run(PG:1)
+12-12 02:08:09.753  1344  1344 W FeatureSplitObservationModule: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-12 02:08:09.753  1344  1344 W FeatureSplitObservationModule: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-12 02:08:09.753  1344  1344 W FeatureSplitObservationModule: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-12 02:08:09.753  1344  1344 W FeatureSplitObservationModule: 	at android.os.Looper.loop(Looper.java:317)
+12-12 02:08:09.753  1344  1344 W FeatureSplitObservationModule: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-12 02:08:09.754  1344  1534 I SystemSubtypesReportModule: SystemSubtypesReportModule.onCreate():51 
+12-12 02:08:09.755   556   828 E WifiChipAidlImpl: setMultiStaPrimaryConnection failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-12 02:08:09.756   366   366 D Zygote  : Forked child process 1772
+12-12 02:08:09.756   556   828 D WifiCountryCode: evaluateAllCmmStateAndApplyIfAllReady: {ConcreteClientModeManager{id=33547 iface=wlan0 role=ROLE_CLIENT_PRIMARY}=true}
+12-12 02:08:09.756   556   828 D WifiCountryCode: updateCountryCode to US
+12-12 02:08:09.756   556   828 D WifiCountryCode: setCountryCodeNative: US, isClientModeOnly: true mDriverCountryCode: null
+12-12 02:08:09.761   556   971 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.sendBroadcastMultiplePermissions:1299 android.content.Context.sendBroadcastMultiplePermissions:2522 com.android.server.TelephonyRegistry.broadcastServiceStateChanged:3697 com.android.server.TelephonyRegistry.notifyServiceStateForPhoneId:1759 com.android.internal.telephony.ITelephonyRegistry$Stub.onTransact:546 
+12-12 02:08:09.761   556   828 D WifiNative: onSetCountryCodeSucceeded: US
+12-12 02:08:09.761   556   828 I WifiCountryCode: Receive onSetCountryCodeSucceeded US
+12-12 02:08:09.761   556   828 I WifiNl80211Manager: Receive country code change to US
+12-12 02:08:09.761   504   504 I wificond: Receive notifyCountryCodeChanged
+12-12 02:08:09.761   556   828 D WifiScanRequestProxy: Sending scan available broadcast: true
+12-12 02:08:09.761   504   504 I wificond: UpdateBandInfo
+12-12 02:08:09.764   504   504 I wificond: 2.4Ghz frequencies: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467 2472 2484
+12-12 02:08:09.765   504   504 I wificond: 5Ghz non-DFS frequencies:
+12-12 02:08:09.765   504   504 I wificond: 5Ghz DFS frequencies: 5180 5200 5220 5240 5260 5280 5300 5320 5500 5520 5540 5560 5580 5600 5620 5640 5660 5680 5700 5745 5765 5785 5805 5825
+12-12 02:08:09.765   504   504 I wificond: 6Ghz frequencies:
+12-12 02:08:09.765   504   504 I wificond: 60Ghz frequencies:
+12-12 02:08:09.766   556   832 I WifiScanningService: Received a request to enable scanning, UID = 1000
+12-12 02:08:09.773   556   832 E WifiStaIfaceAidlImpl: getBackgroundScanCapabilities failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-12 02:08:09.778  1772  1772 I oadcastreceiver: Using CollectorTypeCMC GC.
+12-12 02:08:09.778  1772  1772 W oadcastreceiver: Unexpected CPU variant for x86: x86_64.
+12-12 02:08:09.778  1772  1772 W oadcastreceiver: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-12 02:08:09.781  1772  1772 E oadcastreceiver: Not starting debugger since process cannot load the jdwp agent.
+12-12 02:08:09.783  1344  1344 I AccessPointsListHolderController: AccessPointsListHolderController.removeAccessPoint():304 The access point one_handed is not added
+12-12 02:08:09.783  1344  1344 I AccessPointsListHolderController: AccessPointsListHolderController.removeAccessPoint():304 The access point split is not added
+12-12 02:08:09.785  1344  1344 I AccessPointsListHolderController: AccessPointsListHolderController.removeAccessPoint():304 The access point textediting is not added
+12-12 02:08:09.785  1467  1467 V MediaStore: Examining volume emulated;0 with name external_primary and state checking
+12-12 02:08:09.785  1344  1344 I AccessPointsListHolderController: AccessPointsListHolderController.removeAccessPoint():304 The access point settings is not added
+12-12 02:08:09.785  1467  1467 V MediaProvider: attachVolume() called for internal with state:null
+12-12 02:08:09.786  1344  1344 I AccessPointsListHolderController: AccessPointsListHolderController.removeAccessPoint():304 The access point theme_setting is not added
+12-12 02:08:09.787  1344  1344 I NetworkInfoNotification: NetworkInfoNotification$Listener.onReceive():112 onNetworkLost: networkState = NO_CONNECTION, isAirplaneModeOn = false
+12-12 02:08:09.788  1344  1344 W FeatureSplitObservationModule: FeatureSplitObservationModule.requestDeferredInstallImpl$lambda$1():105 Failed in installing brella_feature_split.
+12-12 02:08:09.788  1344  1344 W FeatureSplitObservationModule: olg: Failed to bind to the service.
+12-12 02:08:09.788  1344  1344 W FeatureSplitObservationModule: 	at okz.b(PG:128)
+12-12 02:08:09.788  1344  1344 W FeatureSplitObservationModule: 	at okw.run(PG:1)
+12-12 02:08:09.788  1344  1344 W FeatureSplitObservationModule: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-12 02:08:09.788  1344  1344 W FeatureSplitObservationModule: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-12 02:08:09.788  1344  1344 W FeatureSplitObservationModule: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-12 02:08:09.788  1344  1344 W FeatureSplitObservationModule: 	at android.os.Looper.loop(Looper.java:317)
+--
+12-12 02:08:10.355  1467  1691 W MediaProvider: Exception encountered while reading xattr:user.extdbsessionid0 from path:/data/user/0/com.google.android.providers.media.module/databases/external.db.
+12-12 02:08:10.365  1467  1691 W MediaProvider: Exception encountered while reading xattr:user.extdbsessionid0 from path:/data/media/0.
+12-12 02:08:10.365  1467  1691 E MediaProvider: Xattr:user.extdbnextrowid0 not found on external storage: android.system.ErrnoException: getxattr failed: ENODATA (No data available)
+12-12 02:08:10.365  1467  1691 W MediaProvider: external.db database inconsistent: isLastUsedDatabaseSession:false, nextRowIdOptionalPresent:false
+12-12 02:08:10.365  1467  1691 E MediaProvider: Xattr:user.extdbnextrowid0 not found on external storage: android.system.ErrnoException: getxattr failed: ENODATA (No data available)
+12-12 02:08:10.369   914  1056 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_4
+12-12 02:08:10.378   556   828 D WifiConnectivityHelper: Firmware supported feature set: 19d81c8b8000019
+12-12 02:08:10.378   556   828 D WifiConnectivityHelper: Firmware roaming is not supported
+12-12 02:08:10.382   556   828 I WifiClientModeImpl: Primary factory MAC address stored in config store: 02:15:b2:00:00:00
+12-12 02:08:10.393   914  1056 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_6
+12-12 02:08:10.396   914  1056 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_7
+12-12 02:08:10.397   556   828 I WifiClientModeImpl: Primary factory MAC address retrieved: 02:15:b2:00:00:00
+12-12 02:08:10.397   914  1056 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-12 02:08:10.402   427   646 I AF::TrackHandle: opChanged OP_PLAY_AUDIO callback received for 
+12-12 02:08:10.402   427   646 I AF::TrackHandle: opChanged OP_PLAY_AUDIO callback received for 
+12-12 02:08:10.402   427   646 I AF::TrackHandle: opChanged OP_PLAY_AUDIO callback received for 
+12-12 02:08:10.402   427   646 I AF::TrackHandle: opChanged OP_PLAY_AUDIO callback received for 
+12-12 02:08:10.402   427   646 I AF::TrackHandle: opChanged OP_PLAY_AUDIO callback received for 
+12-12 02:08:10.405   427   646 I AF::TrackHandle: opChanged OP_PLAY_AUDIO callback received for 
+12-12 02:08:10.405   427   646 I AF::TrackHandle: opChanged OP_PLAY_AUDIO callback received for 
+12-12 02:08:10.405   427   646 I AF::TrackHandle: opChanged OP_PLAY_AUDIO callback received for 
+12-12 02:08:10.406   427   646 I AF::TrackHandle: opChanged OP_PLAY_AUDIO callback received for 
+12-12 02:08:10.406   427   646 I AF::TrackHandle: opChanged OP_PLAY_AUDIO callback received for 
+12-12 02:08:10.406   427   646 I AF::TrackHandle: opChanged OP_PLAY_AUDIO callback received for 
+12-12 02:08:10.406   427   646 I AF::TrackHandle: opChanged OP_PLAY_AUDIO callback received for 
+--
+12-12 02:08:10.464   556   828 W BestClock: java.time.DateTimeException: Missing network time fix
+12-12 02:08:10.467  1467  1691 D MediaProvider: xattr set to ed936ebb-2bb5-453d-8358-39cd982be6be for key:user.extdbsessionid0 on path: /data/user/0/com.google.android.providers.media.module/databases/external.db.
+12-12 02:08:10.468   556   828 W BestClock: java.time.DateTimeException: Missing network time fix
+12-12 02:08:10.474   556   971 I ActivityManager: Broadcasting: Intent { act=com.android.emulator.multidisplay.START flg=0x400000 cmp=com.android.emulator.multidisplay/.MultiDisplayServiceReceiver }
+12-12 02:08:10.475  1689  1689 V GraphicsEnvironment: Currently set values for:
+12-12 02:08:10.475  1689  1689 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-12 02:08:10.475  1689  1689 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-12 02:08:10.475  1689  1689 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-12 02:08:10.475  1689  1689 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-12 02:08:10.476  1694  1694 I ContactsPerf: VoicemailContentProvider.onCreate finish
+12-12 02:08:10.478  1467  1691 D MediaProvider: xattr set to ed936ebb-2bb5-453d-8358-39cd982be6be for key:user.extdbsessionid0 on path: /data/media/0.
+12-12 02:08:10.478  1467  1691 I MediaProvider: SessionId set to ed936ebb-2bb5-453d-8358-39cd982be6be on paths /data/user/0/com.google.android.providers.media.module/databases/external.db and /data/media/0.
+12-12 02:08:10.479   556   578 I DropBoxManagerService: add tag=system_server_strictmode isTagEnabled=true flags=0x2
+12-12 02:08:10.479   556   578 I DropBoxManagerService: add tag=system_server_strictmode isTagEnabled=true flags=0x2
+12-12 02:08:10.488   556   828 D WifiConfigManager: Enable disabled network: "AndroidWifi" num=0
+12-12 02:08:10.490   556   572 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-12 02:08:10.491  1497  1497 I AiAiSpeechRecognition: Scheduling background LanguagePack tasks periodically and onLocaleChange...
+12-12 02:08:10.493   556   572 D PackageManager: Clear ephemeral installer activity
+12-12 02:08:10.494   914  1056 D StylusManager: Stylus InputDevice changed: 2 virtio_input_multi_touch_11
+12-12 02:08:10.496   556   578 I DropBoxManagerService: add tag=system_server_strictmode isTagEnabled=true flags=0x2
+12-12 02:08:10.497   556   578 I DropBoxManagerService: add tag=system_server_strictmode isTagEnabled=true flags=0x2
+12-12 02:08:10.497   556   578 I DropBoxManagerService: add tag=system_server_strictmode isTagEnabled=true flags=0x2
+12-12 02:08:10.497   556   578 I DropBoxManagerService: add tag=system_server_strictmode isTagEnabled=true flags=0x2
+--
+12-12 02:08:10.535   556   828 E WifiChipAidlImpl: getUsableChannels failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-12 02:08:10.536  1086  1086 D CarrierSvcBindHelper: No carrier app for: 0
+12-12 02:08:10.718     0     0 I servicemanager: Caller(pid=556,uid=1000,sid=u:r:system_server:s0) Found android.hardware.wifi.IWifi/default in device VINTF manifest.
+12-12 02:08:10.542   556  1466 D ConnectivityService: requestNetwork for uid/pid:10152/1344 activeRequest: null callbackRequest: 48 [NetworkRequest [ REQUEST id=49, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10152 RequestorUid: 10152 RequestorPkg: com.google.android.inputmethod.latin UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false
+12-12 02:08:10.547   556   835 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 1]
+12-12 02:08:10.548   556   828 E WifiDataStall: onDataConnectionStateChanged unexpected State: -1
+12-12 02:08:10.551   556   828 E MboOceController: onDataConnectionStateChanged unexpected State: -1
+12-12 02:08:10.557   556   642 D CompatChangeReporter: Compat change id reported: 151861875; UID 10095; state: ENABLED
+12-12 02:08:10.557   556   642 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10095, packageName = null, attributionTag = null, token = android.os.Binder@3c5216c, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-12 02:08:10.558   556   828 D WifiClientModeImpl[34433:wlan0]: connectToUserSelectNetwork netId 0, uid 10170, package com.google.android.googlesdksetup, forceReconnect = false, isUserSelected = false, attributionTag = null
+12-12 02:08:10.563   556   828 W BestClock: java.time.DateTimeException: Missing network time fix
+12-12 02:08:10.563   556   828 W BestClock: java.time.DateTimeException: Missing network time fix
+12-12 02:08:10.563   360   390 I netd    : interfaceGetCfg(wlan0) -> {InterfaceConfigurationParcel{ifName: wlan0, hwAddr: 02:15:b2:00:00:00, ipv4Addr: 0.0.0.0, prefixLength: 0, flags: [up, broadcast, multicast]}} <0.13ms>
+12-12 02:08:10.565  1221  1760 E czvx    : Phenotype API error. Event: # fozr@212d5e7b, EventCode: SET_RUNTIME_PROPERTIES [CONTEXT service_id=51 ]
+12-12 02:08:10.565  1221  1760 E czvx    : czue: 29503
+12-12 02:08:10.565  1221  1760 E czvx    : 	at czya.i(:com.google.android.gms@242335041@24.23.35 (190800-646585959):199)
+12-12 02:08:10.565  1221  1760 E czvx    : 	at czvx.h(:com.google.android.gms@242335041@24.23.35 (190800-646585959):18)
+12-12 02:08:10.565  1221  1760 E czvx    : 	at czvx.f(:com.google.android.gms@242335041@24.23.35 (190800-646585959):11)
+12-12 02:08:10.565  1221  1760 E czvx    : 	at boey.hj(:com.google.android.gms@242335041@24.23.35 (190800-646585959):1)
+12-12 02:08:10.565  1221  1760 E czvx    : 	at bofh.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):97)
+12-12 02:08:10.565  1221  1760 E czvx    : 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+12-12 02:08:10.565  1221  1760 E czvx    : 	at angs.c(:com.google.android.gms@242335041@24.23.35 (190800-646585959):50)
+12-12 02:08:10.565  1221  1760 E czvx    : 	at angs.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):76)
+12-12 02:08:10.565  1221  1760 E czvx    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 02:08:10.565  1221  1760 E czvx    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 02:08:10.565  1221  1760 E czvx    : 	at anmg.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+12-12 02:08:10.565  1221  1760 E czvx    : 	at java.lang.Thread.run(Thread.java:1012)
+12-12 02:08:10.567  1629  1629 I A       : Initializing GMS Compliance Client Library...
+12-12 02:08:10.567  1629  1629 I A       : Checking for device compliance...
+12-12 02:08:10.570   556   828 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=49, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10152 RequestorUid: 10152 RequestorPkg: com.google.android.inputmethod.latin UnderlyingNetworks: Null] ]
+12-12 02:08:10.570   556   828 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=49, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10152 RequestorUid: 10152 RequestorPkg: com.google.android.inputmethod.latin UnderlyingNetworks: Null] ]
