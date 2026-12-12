@@ -7,6 +7,10 @@ import androidx.compose.ui.test.performClick
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.allpdf.pro.ui.Tool
 import org.junit.Assert.assertTrue
+import com.allpdf.pro.core.Ctl
+import com.allpdf.pro.engine.ConvertToEngine
+import java.io.File
+import kotlinx.coroutines.runBlocking
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -31,5 +35,12 @@ class UiSmokeTest {
         rule.onNodeWithText("Dark").performClick(); rule.waitForIdle()
         rule.onNodeWithText("Tools").performClick(); rule.waitForIdle()
         rule.onNodeWithText("AllPDF Pro").assertExists()
+    }
+
+    /** HTML -> PDF exactly as the app runs it: with the Activity as context. */
+    @Test fun htmlFromActivity() {
+        val out = File(rule.activity.cacheDir, "ui_html.pdf")
+        runBlocking { ConvertToEngine.htmlToPdf(rule.activity, "<h1>Hello from activity</h1><p>Body text</p>", null, false, out, Ctl()) }
+        assertTrue("blank PDF from activity", ConvertToEngine.isPdfWithContent(out))
     }
 }

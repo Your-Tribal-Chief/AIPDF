@@ -146,9 +146,18 @@ object EditEngine {
 
     fun watermark(input: File, o: WatermarkOpts, out: File, ctl: Ctl): File {
         Pdf.load(input).use { doc ->
-            val font = if (o.text != null) Pdf.unicodeFont(doc, bold = true) else null
+            var font = if (o.text != null) Pdf.unicodeFont(doc, bold = true) else null
+            val shaped = o.image == null && o.text != null && com.allpdf.pro.core.TextImage.needsShaping(o.text, font)
+            var textImgWidthPt = 0f
+            var img: PDImageXObject? = o.image?.let { f -> ImageIO.decode(f, 2000)?.let { b -> LosslessFactory.createFromImage(doc, b).also { b.recycle() } } }
+            if (shaped) {
+                val ppp = 4f
+                val b = com.allpdf.pro.core.TextImage.render(o.text!!, o.size, o.color, true, ppp)
+                textImgWidthPt = b.width / ppp
+                img = LosslessFactory.createFromImage(doc, b); b.recycle()
+                font = null
+            }
             val text = if (font != null) Pdf.encodable(font, o.text!!) else null
-            val img: PDImageXObject? = o.image?.let { f -> ImageIO.decode(f, 2000)?.let { b -> LosslessFactory.createFromImage(doc, b).also { b.recycle() } } }
             require(img != null || !text.isNullOrBlank()) { "Enter watermark text or choose an image" }
             val gs = PDExtendedGraphicsState().apply { nonStrokingAlphaConstant = o.opacity; strokingAlphaConstant = o.opacity }
             val n = doc.numberOfPages
@@ -158,8 +167,8 @@ object EditEngine {
                 val page = doc.getPage(i)
                 val f = PageFrame(page)
                 val (iw, ih) = if (img != null) {
-                    val w = f.width * (o.size / 100f).coerceIn(0.05f, 1f)
-                    w to w * img.height / img.width
+                    val w = if (shaped) textImgWidthPt else f.width * (o.size / 100f).coerceIn(0.05f, 1f)
+                    w to w * img!!.height / img!!.width
                 } else Pdf.textWidth(font!!, text!!, o.size) to o.size * 0.72f
                 val spots: List<Pair<Float, Float>> = if (o.position == 9) {
                     val stepX = (iw * 1.6f).coerceAtLeast(60f); val stepY = (ih * 3f + 40f).coerceAtLeast(60f)
@@ -189,7 +198,7 @@ object EditEngine {
                         val ox = cx - (iw / 2 * Math.cos(rad) + ih / 2 * Math.sin(rad)).toFloat()
                         val oyBottom = cy + (iw / 2 * Math.sin(rad) - ih / 2 * Math.cos(rad)).toFloat() + 0f
                         if (img != null) {
-                            cs.drawImage(img, f.matrix(ox, oyBottom, iw, ih, o.rotation))
+                            cs.drawImage(img!!, f.matrix(ox, oyBottom, iw, ih, o.rotation))
                         } else {
                             cs.beginText()
                             cs.setFont(font!!, 1f)
@@ -225,6 +234,15 @@ object EditEngine {
                         when (o) {
                             is Overlay.Text -> {
                                 val ft = if (o.bold) (bold ?: Pdf.unicodeFont(doc, true).also { bold = it }) else (font ?: Pdf.unicodeFont(doc).also { font = it })
+                                if (com.allpdf.pro.core.TextImage.needsShaping(o.text, ft)) {
+                                    // Bangla etc.: shaped by Android, embedded as a crisp image at the same size/position.
+                                    val ppp = 5f
+                                    val b = com.allpdf.pro.core.TextImage.render(o.text, o.sizePt, o.color, o.bold, ppp)
+                                    val wPt = b.width / ppp; val hPt = b.height / ppp
+                                    val x = LosslessFactory.createFromImage(doc, b); b.recycle()
+                                    cs.drawImage(x, f.matrix(o.x * f.width, o.y * f.height + hPt, wPt, hPt))
+                                    continue
+                                }
                                 cs.setNonStrokingColor(o.color.r(), o.color.g(), o.color.b())
                                 var baseline = o.y * f.height + o.sizePt * 0.85f
                                 for (line in o.text.split('\n')) {

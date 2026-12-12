@@ -146,7 +146,7 @@ fun HtmlPanel(s: ToolSession) {
         Section("Source") {
             if (file != null) { FileRow(file, onRemove = { s.removeInput(0) }) }
             else {
-                OutlinedButton(onClick = { launcher.launch(arrayOf("text/html", "application/xhtml+xml", "text/plain")) }, Modifier.fillMaxWidth()) {
+                OutlinedButton(onClick = { launcher.launch(Tool.HTML_TO_PDF.mimes) }, Modifier.fillMaxWidth()) {
                     Icon(Icons.Filled.FolderOpen, null); Spacer(Modifier.width(8.dp)); Text("Choose an .html file")
                 }
                 Spacer(Modifier.height(10.dp))
@@ -154,7 +154,7 @@ fun HtmlPanel(s: ToolSession) {
             }
         }
         SwitchRow("Landscape pages", landscape) { landscape = it }
-        InfoCard("Network access is blocked: only inline content and files next to the HTML are rendered.")
+        InfoCard("Rendered by the phone's own WebView print engine (selectable text, real page breaks). Network access is blocked, so online images/CSS won't load — inline <style> and data: images work.")
     }
 }
 

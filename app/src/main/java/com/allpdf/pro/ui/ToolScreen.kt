@@ -73,7 +73,7 @@ fun ToolScreen(s: ToolSession, nav: Nav) {
             )
         },
     ) { pad ->
-        Box(Modifier.padding(pad).fillMaxSize()) {
+        Box(Modifier.padding(pad).consumeWindowInsets(pad).fillMaxSize()) {
             when (s.phase) {
                 Phase.PICK -> PickCard(s.tool, s.importing) { picker.launch(s.tool.multi) }
                 Phase.READY -> ToolPanel(s, nav, picker)
@@ -108,14 +108,14 @@ private fun ErrorPanel(s: ToolSession) {
 @Composable
 fun ActionBar(text: String, enabled: Boolean = true, icon: androidx.compose.ui.graphics.vector.ImageVector? = null, onClick: () -> Unit) {
     Surface(tonalElevation = 3.dp, shadowElevation = 8.dp) {
-        Box(Modifier.fillMaxWidth().navigationBarsPadding().padding(16.dp)) { PrimaryButton(text, enabled, icon, onClick = onClick) }
+        Box(Modifier.fillMaxWidth().padding(16.dp)) { PrimaryButton(text, enabled, icon, onClick = onClick) }
     }
 }
 
 /** Options layout: scrollable content + pinned action button. */
 @Composable
 fun OptionsLayout(button: String, enabled: Boolean = true, icon: androidx.compose.ui.graphics.vector.ImageVector? = null, onRun: () -> Unit, content: @Composable ColumnScope.() -> Unit) {
-    Column(Modifier.fillMaxSize()) {
+    Column(Modifier.fillMaxSize().imePadding()) {
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 8.dp), content = content)
         ActionBar(button, enabled, icon, onRun)
     }

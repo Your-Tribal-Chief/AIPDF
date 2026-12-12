@@ -2,6 +2,7 @@ package com.allpdf.pro.engine
 
 import android.annotation.SuppressLint
 import android.content.Context
+import android.graphics.Bitmap
 import android.graphics.pdf.PdfDocument
 import android.view.View
 import android.webkit.WebView
@@ -171,67 +172,177 @@ object ConvertToEngine {
 
     // ---------------------------------------------------------------- HTML
 
-    /** Renders HTML through the system WebView into vector PDF pages. Network loads are blocked. */
+    /**
+     * HTML -> PDF on-device. Strategy 1: the system WebView print engine (vector text, real pagination,
+     * same as Chrome "Save as PDF"). Strategy 2 (fallback): WebView attached to the window and captured
+     * page by page. Every result is checked so a blank PDF is never returned. Network loads are blocked.
+     */
+    suspend fun htmlToPdf(ctx: Context, html: String?, file: File?, landscape: Boolean, out: File, ctl: Ctl): File {
+        val source = when {
+            file != null -> file.readText()
+            !html.isNullOrBlank() -> html
+            else -> error("Choose an HTML file or paste some HTML")
+        }
+        val baseUrl = file?.parentFile?.let { "file://" + it.absolutePath + "/" }
+        val errors = ArrayList<String>()
+        try {
+            ctl.step(0.05f, "Loading HTML…")
+            printWithWebView(ctx, source, baseUrl, landscape, out, ctl)
+            ctl.step(0.9f, "Checking output…")
+            if (isPdfWithContent(out)) { ctl.step(1f); return out }
+            errors.add("print engine produced an empty page")
+        } catch (e: kotlinx.coroutines.CancellationException) {
+            if (ctl.isCancelled) throw e
+            errors.add(e.message ?: "timeout")
+        } catch (e: Throwable) {
+            errors.add(e.javaClass.simpleName + ": " + (e.message ?: ""))
+        }
+        ctl.step(0.5f, "Trying compatibility renderer…")
+        try {
+            captureWithWebView(ctx, source, baseUrl, landscape, out, ctl.sub(0.5f, 1f))
+            if (isPdfWithContent(out)) { ctl.step(1f); return out }
+            errors.add("capture produced an empty page")
+        } catch (e: kotlinx.coroutines.CancellationException) {
+            if (ctl.isCancelled) throw e
+            errors.add(e.message ?: "timeout")
+        } catch (e: Throwable) {
+            errors.add(e.javaClass.simpleName + ": " + (e.message ?: ""))
+        }
+        error("Couldn't render this HTML (${errors.joinToString("; ")}). Make sure Android System WebView is installed and up to date.")
+    }
+
     @SuppressLint("SetJavaScriptEnabled")
-    suspend fun htmlToPdf(ctx: Context, html: String?, file: File?, landscape: Boolean, out: File, ctl: Ctl): File = withContext(Dispatchers.Main) {
-        ctl.step(0.05f, "Loading HTML…")
+    private fun newWebView(ctx: Context): WebView = WebView(ctx).apply {
+        settings.javaScriptEnabled = true
+        settings.blockNetworkLoads = true
+        settings.allowFileAccess = true
+        settings.domStorageEnabled = true
+        settings.loadWithOverviewMode = false
+        settings.useWideViewPort = false
+        setBackgroundColor(android.graphics.Color.WHITE)
+    }
+
+    /** Loads [html] and suspends until the page has finished loading (plus a settle delay). */
+    private suspend fun load(wv: WebView, html: String, baseUrl: String?) {
+        withTimeout(25_000) {
+            suspendCancellableCoroutine<Unit> { cont ->
+                wv.webViewClient = object : WebViewClient() {
+                    override fun onPageFinished(view: WebView?, url: String?) { if (cont.isActive) cont.resume(Unit) }
+                }
+                wv.loadDataWithBaseURL(baseUrl, html, "text/html", "utf-8", null)
+            }
+        }
+        delay(600)
+    }
+
+    private fun activityOf(ctx: Context): android.app.Activity? {
+        var c: Context? = ctx
+        while (c is android.content.ContextWrapper) { if (c is android.app.Activity) return c; c = c.baseContext }
+        return null
+    }
+
+    /** Temporarily attaches [wv] (invisible, behind the UI) so Chromium renders it like a real view. */
+    private fun attach(ctx: Context, wv: WebView, w: Int, h: Int): Boolean {
+        val act = activityOf(ctx) ?: return false
+        val root = act.window?.decorView as? android.view.ViewGroup ?: return false
+        wv.alpha = 0.01f
+        root.addView(wv, 0, android.view.ViewGroup.LayoutParams(w, h))
+        return true
+    }
+
+    private fun detach(wv: WebView) { (wv.parent as? android.view.ViewGroup)?.removeView(wv) }
+
+    private suspend fun printWithWebView(ctx: Context, html: String, baseUrl: String?, landscape: Boolean, out: File, ctl: Ctl) = withContext(Dispatchers.Main) {
+        val wv = newWebView(ctx)
+        val dm = ctx.resources.displayMetrics
+        val attached = attach(ctx, wv, dm.widthPixels, dm.heightPixels)
+        try {
+            load(wv, html, baseUrl)
+            ctl.step(0.3f, "Laying out pages…")
+            val media = if (landscape) android.print.PrintAttributes.MediaSize.ISO_A4.asLandscape() else android.print.PrintAttributes.MediaSize.ISO_A4.asPortrait()
+            val attrs = android.print.PrintAttributes.Builder()
+                .setMediaSize(media)
+                .setResolution(android.print.PrintAttributes.Resolution("pdf", "pdf", 600, 600))
+                .setMinMargins(android.print.PrintAttributes.Margins(400, 400, 400, 400))
+                .setColorMode(android.print.PrintAttributes.COLOR_MODE_COLOR)
+                .build()
+            val adapter = wv.createPrintDocumentAdapter("AllPDF")
+            val pfd = android.os.ParcelFileDescriptor.open(out,
+                android.os.ParcelFileDescriptor.MODE_READ_WRITE or android.os.ParcelFileDescriptor.MODE_CREATE or android.os.ParcelFileDescriptor.MODE_TRUNCATE)
+            try {
+                withTimeout(45_000) {
+                    suspendCancellableCoroutine<Unit> { cont ->
+                        android.print.AllPdfPrinter.print(adapter, attrs, pfd) { err ->
+                            if (cont.isActive) { if (err == null) cont.resume(Unit) else cont.resumeWith(Result.failure(err)) }
+                        }
+                    }
+                }
+            } finally { try { pfd.close() } catch (_: Exception) {} }
+        } finally {
+            if (attached) detach(wv)
+            wv.destroy()
+        }
+    }
+
+    /** Fallback: attached WebView drawn slice by slice into bitmaps, embedded as PDF pages. */
+    private suspend fun captureWithWebView(ctx: Context, html: String, baseUrl: String?, landscape: Boolean, out: File, ctl: Ctl) = withContext(Dispatchers.Main) {
         val density = ctx.resources.displayMetrics.density
         val pageW = if (landscape) 842f else 595f
         val pageH = if (landscape) 595f else 842f
         val margin = 28f
-        val cssWidth = if (landscape) 1123 else 794
-        val viewW = (cssWidth * density).toInt()
-        val wv = WebView(ctx)
+        val viewW = ((if (landscape) 1123 else 794) * density).toInt()
+        val wv = newWebView(ctx)
+        wv.setLayerType(View.LAYER_TYPE_SOFTWARE, null)
+        val attached = attach(ctx, wv, viewW, (viewW * 1.4f).toInt())
         try {
-            wv.settings.apply {
-                javaScriptEnabled = true
-                blockNetworkLoads = true
-                allowFileAccess = true
-                loadWithOverviewMode = false
-                useWideViewPort = false
+            if (!attached) {
+                wv.measure(View.MeasureSpec.makeMeasureSpec(viewW, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec((viewW * 1.4f).toInt(), View.MeasureSpec.EXACTLY))
+                wv.layout(0, 0, viewW, (viewW * 1.4f).toInt())
             }
-            wv.setLayerType(View.LAYER_TYPE_SOFTWARE, null)
-            wv.measure(View.MeasureSpec.makeMeasureSpec(viewW, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(1000, View.MeasureSpec.EXACTLY))
-            wv.layout(0, 0, viewW, 1000)
-            withTimeout(30_000) {
-                suspendCancellableCoroutine<Unit> { cont ->
-                    wv.webViewClient = object : WebViewClient() {
-                        override fun onPageFinished(view: WebView?, url: String?) { if (cont.isActive) cont.resume(Unit) }
-                    }
-                    if (file != null) wv.loadUrl("file://" + file.absolutePath)
-                    else wv.loadDataWithBaseURL(null, html ?: "", "text/html", "utf-8", null)
-                }
-            }
-            delay(700)
-            ctl.step(0.4f, "Laying out…")
-            wv.measure(View.MeasureSpec.makeMeasureSpec(viewW, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED))
-            val contentH = maxOf(wv.measuredHeight, (wv.contentHeight * density).toInt(), 1)
+            load(wv, html, baseUrl)
+            val contentH = maxOf((wv.contentHeight * density).toInt(), 1)
+            val lp = wv.layoutParams
+            if (attached && lp != null) { lp.height = contentH; wv.layoutParams = lp; delay(50) }
+            wv.measure(View.MeasureSpec.makeMeasureSpec(viewW, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(contentH, View.MeasureSpec.EXACTLY))
             wv.layout(0, 0, viewW, contentH)
-            delay(300)
+            delay(500)
             val scale = (pageW - 2 * margin) / viewW
             val sliceH = ((pageH - 2 * margin) / scale).toInt()
-            val pages = ((contentH + sliceH - 1) / sliceH).coerceIn(1, 500)
+            val pages = ((contentH + sliceH - 1) / sliceH).coerceIn(1, 300)
             val pdf = PdfDocument()
-            for (i in 0 until pages) {
-                ctl.step(0.4f + 0.55f * i / pages, "Rendering page ${i + 1} of $pages")
-                val page = pdf.startPage(PdfDocument.PageInfo.Builder(pageW.toInt(), pageH.toInt(), i + 1).create())
-                val c = page.canvas
-                c.save()
-                c.translate(margin, margin)
-                c.scale(scale, scale)
-                c.clipRect(0, 0, viewW, sliceH)
-                c.translate(0f, -(i * sliceH).toFloat())
-                wv.draw(c)
-                c.restore()
-                pdf.finishPage(page)
-            }
-            FileOutputStream(out).use { pdf.writeTo(it) }
-            pdf.close()
-            ctl.step(1f)
-            out
+            val bmp = Bitmap.createBitmap(viewW, sliceH, Bitmap.Config.ARGB_8888)
+            try {
+                for (i in 0 until pages) {
+                    ctl.step(i.toFloat() / pages, "Capturing page ${i + 1} of $pages")
+                    bmp.eraseColor(android.graphics.Color.WHITE)
+                    val bc = android.graphics.Canvas(bmp)
+                    bc.translate(0f, -(i * sliceH).toFloat())
+                    wv.draw(bc)
+                    val page = pdf.startPage(PdfDocument.PageInfo.Builder(pageW.toInt(), pageH.toInt(), i + 1).create())
+                    val c = page.canvas
+                    c.translate(margin, margin); c.scale(scale, scale)
+                    c.drawBitmap(bmp, 0f, 0f, android.graphics.Paint(android.graphics.Paint.FILTER_BITMAP_FLAG))
+                    pdf.finishPage(page)
+                }
+                FileOutputStream(out).use { pdf.writeTo(it) }
+            } finally { pdf.close(); bmp.recycle() }
         } finally {
+            if (attached) detach(wv)
             wv.destroy()
         }
+    }
+
+    /** True if the PDF opens and its first page has visible (non-white) content. */
+    fun isPdfWithContent(f: File): Boolean {
+        if (!f.exists() || f.length() < 200) return false
+        return try {
+            com.allpdf.pro.core.PageRenderer(f).use { r ->
+                if (r.pageCount == 0) return false
+                val b = r.render(0, 300)
+                val px = IntArray(b.width * b.height); b.getPixels(px, 0, b.width, 0, 0, b.width, b.height); b.recycle()
+                px.count { c -> ((c shr 16 and 0xFF) + (c shr 8 and 0xFF) + (c and 0xFF)) < 600 } > px.size / 2000
+            }
+        } catch (_: Throwable) { false }
     }
 }
 

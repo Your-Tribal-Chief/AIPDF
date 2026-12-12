@@ -108,7 +108,17 @@ class EnginesTest {
         val f = out("t.pptx"); FileOutputStream(f).use { p.write(it) }; valid(ConvertToEngine.pptToPdf(f, out("p.pdf"), c), 2) }
     @Test fun c04_excel() { val x = XlsxWriter(); x.sheet("S", (0 until 120).map { listOf<Any>("row $it", it.toDouble(), "x") }, true)
         val f = out("t.xlsx"); FileOutputStream(f).use { x.write(it) }; valid(ConvertToEngine.excelToPdf(f, out("x.pdf"), c)) }
-    @Test fun c05_html() = runBlocking { valid(ConvertToEngine.htmlToPdf(InstrumentationRegistry.getInstrumentation().targetContext, "<h1>Hi</h1>" + "<p>para</p>".repeat(200), null, false, out("h.pdf"), c)) }
+    @Test fun c05_html() = runBlocking {
+        val html = "<html><body><h1>Hello AllPDF</h1>" + (1..120).joinToString("") { "<p>Paragraph number $it with some text.</p>" } + "<p>বাংলা লেখা</p></body></html>"
+        val f = ConvertToEngine.htmlToPdf(InstrumentationRegistry.getInstrumentation().targetContext, html, null, false, out("h.pdf"), c)
+        valid(f); assertTrue("HTML PDF is blank", ConvertToEngine.isPdfWithContent(f))
+        Pdf.load(f).use { d -> assertTrue("expected multiple pages", d.numberOfPages >= 2) }
+    }
+    @Test fun c06_htmlFile() = runBlocking {
+        val src = out("page.html").apply { writeText("<html><head><style>h1{color:#e5322d}</style></head><body><h1>File Title</h1><table border=1><tr><td>A</td><td>B</td></tr></table></body></html>") }
+        val f = ConvertToEngine.htmlToPdf(InstrumentationRegistry.getInstrumentation().targetContext, null, src, true, out("hf.pdf"), c)
+        assertTrue("HTML file PDF is blank", ConvertToEngine.isPdfWithContent(f))
+    }
     @Test fun d01_toImages() = runBlocking { assertEquals(3, ConvertFromEngine.renderPages(pdf, null, 100, false, dir, c).size); assertTrue(ConvertFromEngine.extractImages(pdf, dir, c).isNotEmpty()) }
     @Test fun d02_toDocx() = valid(ConvertFromEngine.toDocx(pdf, true, out("o.docx"), c))
     @Test fun d03_toPptx() { valid(ConvertFromEngine.toPptx(pdf, false, out("a.pptx"), c)); valid(ConvertFromEngine.toPptx(pdf, true, out("b.pptx"), c)) }
@@ -123,6 +133,14 @@ class EnginesTest {
         Overlay.Text(0, 0.1f, 0.1f, "Hello\nনমস্কার", 14f, Color.RED), Overlay.Image(0, 0.5f, 0.5f, 0.3f, 0.2f, img),
         Overlay.Shape(1, Overlay.ShapeKind.CIRCLE, 0.1f, 0.1f, 0.4f, 0.3f, Color.BLUE, 2f), Overlay.Shape(1, Overlay.ShapeKind.ARROW, 0.1f, 0.5f, 0.6f, 0.6f, Color.BLACK, 2f),
         Overlay.Shape(2, Overlay.ShapeKind.HIGHLIGHT, 0.1f, 0.1f, 0.6f, 0.15f, Color.YELLOW, 1f), Overlay.Ink(2, listOf(0.1f to 0.5f, 0.2f to 0.6f, 0.3f to 0.5f), Color.BLACK, 3f)), out("ed.pdf"), c), 3)
+    @Test fun e07_banglaText() {
+        val before = Pdf.load(pdf).use { it.getPage(0).resources.xObjectNames.count() }
+        EditEngine.applyOverlays(pdf, listOf(Overlay.Text(0, 0.1f, 0.05f, "আমার সোনার বাংলা", 18f, Color.BLACK)), out("bn.pdf"), c)
+        val after = Pdf.load(out("bn.pdf")).use { it.getPage(0).resources.xObjectNames.count() }
+        assertTrue("Bangla text was not drawn ($before -> $after)", after > before)
+        EditEngine.watermark(pdf, EditEngine.WatermarkOpts(text = "গোপনীয়"), out("bnwm.pdf"), c)
+        assertTrue(Pdf.load(out("bnwm.pdf")).use { it.getPage(0).resources.xObjectNames.count() } > before)
+    }
     @Test fun e06_forms() {
         val f1 = EditEngine.fillForm(pdf, emptyMap(), listOf(Overlay.Field(0, Overlay.FieldKind.TEXT, 0.1f, 0.1f, 0.5f, 0.15f, "name"), Overlay.Field(0, Overlay.FieldKind.CHECKBOX, 0.6f, 0.1f, 0.65f, 0.13f, "agree")), false, out("f1.pdf"), c)
         val fields = EditEngine.readFields(f1); assertEquals(2, fields.size)

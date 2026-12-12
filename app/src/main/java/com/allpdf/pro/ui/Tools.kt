@@ -64,11 +64,24 @@ enum class Tool(val title: String, val desc: String, val cat: Cat, val icon: Ima
             Input.PDF, Input.PDFS, Input.TWO_PDFS -> arrayOf("application/pdf")
             Input.IMAGES -> arrayOf("image/jpeg", "image/png", "image/webp", "image/*")
             Input.PDF_OR_IMAGES -> arrayOf("application/pdf", "image/*")
-            Input.WORD -> arrayOf("application/msword", "application/vnd.openxmlformats-officedocument.wordprocessingml.document", "application/rtf", "text/plain", "text/rtf")
-            Input.PPT -> arrayOf("application/vnd.ms-powerpoint", "application/vnd.openxmlformats-officedocument.presentationml.presentation")
-            Input.EXCEL -> arrayOf("application/vnd.ms-excel", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "text/csv", "text/comma-separated-values")
-            Input.HTML -> arrayOf("text/html", "application/xhtml+xml", "text/plain")
+            // Files shared via chat apps / downloads often arrive as octet-stream; extensions are validated on import.
+            Input.WORD -> arrayOf("application/msword", "application/vnd.openxmlformats-officedocument.wordprocessingml.document", "application/rtf", "text/plain", "text/rtf", "application/octet-stream", "application/zip")
+            Input.PPT -> arrayOf("application/vnd.ms-powerpoint", "application/vnd.openxmlformats-officedocument.presentationml.presentation", "application/octet-stream", "application/zip")
+            Input.EXCEL -> arrayOf("application/vnd.ms-excel", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "text/csv", "text/comma-separated-values", "application/octet-stream", "application/zip")
+            Input.HTML -> arrayOf("text/html", "application/xhtml+xml", "text/plain", "application/octet-stream")
             Input.NONE -> arrayOf("image/*")
+        }
+
+    /** Accepted file extensions (null = any). */
+    val extensions: Set<String>?
+        get() = when (input) {
+            Input.PDF, Input.PDFS, Input.TWO_PDFS -> setOf("pdf")
+            Input.IMAGES, Input.NONE -> setOf("jpg", "jpeg", "png", "webp", "gif", "bmp", "heic", "heif")
+            Input.PDF_OR_IMAGES -> setOf("pdf", "jpg", "jpeg", "png", "webp", "gif", "bmp", "heic", "heif")
+            Input.WORD -> setOf("docx", "doc", "rtf", "txt", "md", "docm", "dotx")
+            Input.PPT -> setOf("pptx", "ppt", "pptm", "ppsx", "potx")
+            Input.EXCEL -> setOf("xlsx", "xls", "csv", "xlsm", "xltx")
+            Input.HTML -> setOf("html", "htm", "xhtml", "txt")
         }
 
     val multi: Boolean get() = input == Input.PDFS || input == Input.IMAGES || input == Input.PDF_OR_IMAGES || input == Input.TWO_PDFS

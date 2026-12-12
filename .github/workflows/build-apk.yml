@@ -109,6 +109,10 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        api: [34, 35]
     steps:
       - uses: actions/checkout@v4
 
@@ -125,12 +129,12 @@ jobs:
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
 
-      - name: Run instrumented tests on emulator (API 34)
+      - name: Run instrumented tests on emulator (API ${{ matrix.api }})
         id: tests
         continue-on-error: true
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 34
+          api-level: ${{ matrix.api }}
           arch: x86_64
           target: google_apis
           ram-size: 4096M
@@ -150,12 +154,12 @@ jobs:
           cp test.log logcat.txt /tmp/t/ 2>/dev/null || true
           find app/build/outputs/androidTest-results -name "*.xml" -exec cp {} /tmp/t/ \; 2>/dev/null || true
           grep -E "AndroidRuntime|FATAL|Exception|Error" -A20 /tmp/t/logcat.txt 2>/dev/null | head -400 > /tmp/t/crashes.txt || true
-          echo "sha=${GITHUB_SHA} run=${GITHUB_RUN_NUMBER} tests=${{ steps.tests.outcome }}" > /tmp/t/status.txt
+          echo "sha=${GITHUB_SHA} run=${GITHUB_RUN_NUMBER} api=${{ matrix.api }} tests=${{ steps.tests.outcome }}" > /tmp/t/status.txt
           cd /tmp/t
-          git init -q -b ci-test
+          git init -q -b ci-test-${{ matrix.api }}
           git config user.name "ci-bot"; git config user.email "ci-bot@users.noreply.github.com"
-          git add -A; git commit -q -m "Device tests run ${GITHUB_RUN_NUMBER}"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ci-test
+          git add -A; git commit -q -m "Device tests run ${GITHUB_RUN_NUMBER} API ${{ matrix.api }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ci-test-${{ matrix.api }}
 
       - name: Fail if tests failed
         if: steps.tests.outcome != 'success'

@@ -91,6 +91,12 @@ class ToolSession(val tool: Tool, initial: List<File> = emptyList()) {
     }
 
     suspend fun addFile(f: File) {
+        val ext = f.extension.lowercase()
+        val allowed = tool.extensions
+        if (allowed != null && ext.isNotEmpty() && ext !in allowed) {
+            error = "\"${f.name}\" isn't supported here. Use: ${allowed.joinToString(", ") { "." + it }}"
+            return
+        }
         if (f.extension.equals("pdf", true) && decrypts) {
             val state = withContext(Dispatchers.IO) {
                 try {
