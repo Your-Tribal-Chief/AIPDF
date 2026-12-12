@@ -177,7 +177,11 @@ object ConvertToEngine {
      * same as Chrome "Save as PDF"). Strategy 2 (fallback): WebView attached to the window and captured
      * page by page. Every result is checked so a blank PDF is never returned. Network loads are blocked.
      */
+    /** "print" (vector, selectable text) or "capture" (image pages) — set by the last htmlToPdf call. */
+    @Volatile var lastHtmlStrategy: String = ""
+
     suspend fun htmlToPdf(ctx: Context, html: String?, file: File?, landscape: Boolean, out: File, ctl: Ctl): File {
+        lastHtmlStrategy = ""
         val source = when {
             file != null -> file.readText()
             !html.isNullOrBlank() -> html
@@ -189,7 +193,7 @@ object ConvertToEngine {
             ctl.step(0.05f, "Loading HTML…")
             printWithWebView(ctx, source, baseUrl, landscape, out, ctl)
             ctl.step(0.9f, "Checking output…")
-            if (isPdfWithContent(out)) { ctl.step(1f); return out }
+            if (isPdfWithContent(out)) { lastHtmlStrategy = "print"; ctl.step(1f); return out }
             errors.add("print engine produced an empty page")
         } catch (e: kotlinx.coroutines.CancellationException) {
             if (ctl.isCancelled) throw e
@@ -200,7 +204,7 @@ object ConvertToEngine {
         ctl.step(0.5f, "Trying compatibility renderer…")
         try {
             captureWithWebView(ctx, source, baseUrl, landscape, out, ctl.sub(0.5f, 1f))
-            if (isPdfWithContent(out)) { ctl.step(1f); return out }
+            if (isPdfWithContent(out)) { lastHtmlStrategy = "capture"; ctl.step(1f); return out }
             errors.add("capture produced an empty page")
         } catch (e: kotlinx.coroutines.CancellationException) {
             if (ctl.isCancelled) throw e

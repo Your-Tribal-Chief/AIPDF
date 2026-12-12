@@ -140,7 +140,10 @@ fun HtmlPanel(s: ToolSession) {
         s.run(ctx) { c ->
             val out = File(s.workDir, "${file?.baseName() ?: "page"}.pdf")
             ConvertToEngine.htmlToPdf(ctx, if (file == null) h else null, file, land, out, c)
-            ToolResult(listOf(out), "Rendered with the on-device WebView engine")
+            val pages = com.allpdf.pro.core.Pdf.pageCount(out)
+            ToolResult(listOf(out), "$pages page${if (pages == 1) "" else "s"}",
+                listOf(if (ConvertToEngine.lastHtmlStrategy == "print") "Rendered by the WebView print engine — text is selectable and searchable."
+                       else "Rendered in compatibility mode (pages saved as images)."))
         }
     }) {
         Section("Source") {

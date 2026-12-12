@@ -112,6 +112,8 @@ class EnginesTest {
         val html = "<html><body><h1>Hello AllPDF</h1>" + (1..120).joinToString("") { "<p>Paragraph number $it with some text.</p>" } + "<p>বাংলা লেখা</p></body></html>"
         val f = ConvertToEngine.htmlToPdf(InstrumentationRegistry.getInstrumentation().targetContext, html, null, false, out("h.pdf"), c)
         valid(f); assertTrue("HTML PDF is blank", ConvertToEngine.isPdfWithContent(f))
+        assertEquals("print engine should be used", "print", ConvertToEngine.lastHtmlStrategy)
+        Pdf.load(f).use { d -> assertTrue("no selectable text", WordStripper().plainText(d, 0).contains("Hello")) }
         Pdf.load(f).use { d -> assertTrue("expected multiple pages", d.numberOfPages >= 2) }
     }
     @Test fun c06_htmlFile() = runBlocking {

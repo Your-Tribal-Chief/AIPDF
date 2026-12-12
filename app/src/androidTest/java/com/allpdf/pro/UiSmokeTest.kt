@@ -42,5 +42,6 @@ class UiSmokeTest {
         val out = File(rule.activity.cacheDir, "ui_html.pdf")
         runBlocking { ConvertToEngine.htmlToPdf(rule.activity, "<h1>Hello from activity</h1><p>Body text</p>", null, false, out, Ctl()) }
         assertTrue("blank PDF from activity", ConvertToEngine.isPdfWithContent(out))
+        org.junit.Assert.assertEquals("print", ConvertToEngine.lastHtmlStrategy)
     }
 }
